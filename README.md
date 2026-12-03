@@ -1,0 +1,56 @@
+<div align="center">
+
+# Aventura · Cobblemon 26.3
+
+**A community adventure, assembled from pinned Fabric ports.**
+
+[Install](#install) · [What is included](#what-is-included) · [Build and verify](#build-and-verify) · [Português](README.pt-BR.md)
+
+</div>
+
+> **Experimental public candidate.** This unofficial community modpack uses
+> pre-release ports and is not endorsed by the original projects. Back up worlds
+> and use a separate instance. A dedicated-server startup does not prove that
+> every client feature, battle or multiplayer scenario works.
+
+## Install
+
+Download the experimental `.mrpack` from this repository's Releases and import
+it in a launcher that supports the Modrinth modpack format. The launcher must
+be able to fetch the pinned downloads from Modrinth, GitHub and the Fuzs Maven
+repository. Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
+25**. This is a direct GitHub distribution, not a claim that the pack has been
+approved for publication on Modrinth or CurseForge. CurseForge's local ZIP
+format is different; importing `.mrpack` in CurseForge is not assumed to work.
+
+On a dedicated server, install the server-supported mods from the same lock;
+JEI and Mod Menu are marked client-only in this manifest. All players and the
+server must use matching builds. Back up existing worlds before upgrading.
+
+## What is included
+
+The Macaw-furniture profile pins Cobblemon, Aventura, Raid Dens, Asymmetric
+Battles, Mega Showdown, RCT API, RCT Mod and their dependencies. It references
+19 exact JARs via URLs and SHA-1/SHA-512 hashes; the `.mrpack` does not embed
+the JARs. The original projects have different licenses and remain credited in
+their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
+links the sources, releases and known limitations.
+
+This public profile does not include the separately supplied private Pokémon
+voices. The optional [ambient sound guide](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md)
+explains how to add audio you are authorized to use.
+
+## Build and verify
+
+Python 3 is sufficient; no third-party Python packages are required.
+
+```sh
+python verify_downloads.py  # downloads each pinned file and checks its hashes
+python build.py             # creates dist/aventura-26.3-public1.mrpack
+```
+
+The exact locked 19-JAR set was checked in a disposable loopback-only server,
+which started a new world and loaded trainers. That test had no connected
+player. Client import, a real raid and authenticated multiplayer remain to be
+validated for the final pack. Report issues with the exact versions, steps and
+relevant logs, excluding account details and private files.

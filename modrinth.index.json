@@ -1,0 +1,298 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "0.7.0-dev.public1",
+  "name": "Aventura · Cobblemon 26.3 (Experimental)",
+  "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
+  "files": [
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+26.3.jar",
+      "hashes": {
+        "sha1": "3e88780eee012c8c822b7042b0179c6f8050b07c",
+        "sha512": "bafe3eb73c6e4ddf104e5206da9329e2df2c11ed2bc5b592e8538184966d73d1cee749ba2a0dcde265b8442ef3e6aaac0ca3047a166b45eebd8680a47e65e7fc"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/download/cobblemon-1.8.4-26.3-dev.1/Cobblemon-fabric-1.8.4%2B26.3.jar"
+      ],
+      "fileSize": 158613761
+    },
+    {
+      "path": "mods/accessories-fabric-1.4.3-beta+26.3.jar",
+      "hashes": {
+        "sha1": "4982401cb61fc9d6f88a758a8c13d2e5136449e3",
+        "sha512": "ece2e19af851946dcca965750dfb48a9c85014edccdfb7d9066d427d9612f1b205b8e74d8cc365bb1a36180f7d586b66cc30203eb48f2d1d68b413edbd7237bf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/roggy666/accessories-26.3/releases/download/Fabric-26.3/accessories-fabric-1.4.3-beta%2B26.3.jar"
+      ],
+      "fileSize": 1446818
+    },
+    {
+      "path": "mods/architectury-fabric-22.0.5.jar",
+      "hashes": {
+        "sha1": "8c5f566e32bd47fbb80be4932b9be1cfa97c4e3a",
+        "sha512": "14c61af2088b80b465f06edd3b3005038fa5be1c95a2161ce712c8da408a358038b7cd7ae4acf3198f6d47c693e4fdf65d646dac7e124f7cdd7f32bbc0dcd0ce"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1pMaB6So/architectury-fabric-22.0.5.jar"
+      ],
+      "fileSize": 622542
+    },
+    {
+      "path": "mods/asymmetricbattles-fabric-1.5.1+1.8.4+26.3-dev.jar",
+      "hashes": {
+        "sha1": "b62394c429d270df4857fedceec047ba13095551",
+        "sha512": "58d9a27e6f98b8146a14f34e19d4598d372f09d5806fb54d5cd38c51303183379a2567b515b0bc3e1f884f2f4f57dad1af29d68f5505cc9ba5241e207b7216c9"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/download/asymmetric-1.5.1-26.3-dev.1/asymmetricbattles-fabric-1.5.1%2B1.8.4%2B26.3-dev.jar"
+      ],
+      "fileSize": 1349763
+    },
+    {
+      "path": "mods/aventura-pilot-0.7.0-dev-macaw.jar",
+      "hashes": {
+        "sha1": "9b1fb3999bedf55c1cf869c34bb238a5b5e48547",
+        "sha512": "6043dcbdf15c1132330af3a8f04e477b1307fec77276eb26524b5dc589e721dffa7f03d9dbb8bf8c515bf8dde0068d8dbab1f767149ac779643ece1dc7b3abb9"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/cobblemon-aventura-26.3-public/releases/download/aventura-0.7.0-26.3-dev.1/aventura-pilot-0.7.0-dev-macaw.jar"
+      ],
+      "fileSize": 2292245
+    },
+    {
+      "path": "mods/cobblemonraiddens-fabric-0.14.4+1.8.4+26.3-dev.3.jar",
+      "hashes": {
+        "sha1": "add115de1b85e7c7063f8878a2c2be42250bb235",
+        "sha512": "0b2cc796988544881999efd62f1624603ef32e9035f811df7cb7ca65037c32c080b14adec86762f6acde40a60f15ca5150afd6cff7c6a9f58a4c3b17bc4f791a"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/download/raiddens-0.14.4-26.3-dev.3/cobblemonraiddens-fabric-0.14.4%2B1.8.4%2B26.3-dev.3.jar"
+      ],
+      "fileSize": 2952734
+    },
+    {
+      "path": "mods/fabric-api-0.162.0+26.3.jar",
+      "hashes": {
+        "sha1": "273cd2dcbd92d1559edcc91c9f23fee47f6ff93f",
+        "sha512": "5ab70908952f1d2346d16b122ca31327f4055db59c279a1bc3c3c581ce359bb541cba15730f55b0727be7c7c4debc4a4412a183c228e0d4dea81c734f7b412ce"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/v2j28coa/fabric-api-0.162.0%2B26.3.jar"
+      ],
+      "fileSize": 1772377
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
+      "hashes": {
+        "sha1": "62ae40a31b689b52fde399f2143d547a631e942c",
+        "sha512": "91404f87774466ce8604aafea791d8cc97b603bc310dce17c8188f94f7783cca6dc14fc726ce871ca317bfe9033c199d8d858d51284106a00754e952147703b8"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Ha28R6CL/versions/eRRZzGMc/fabric-language-kotlin-1.14.1%2Bkotlin.2.4.20.jar"
+      ],
+      "fileSize": 8142858
+    },
+    {
+      "path": "mods/forgeconfigapiport-fabric-26.3.1.jar",
+      "hashes": {
+        "sha1": "a3d7e4877b17fd27471d97267b109e5cc0c83455",
+        "sha512": "f3bb4ad2bb063744ade6b45b1e8797fb7827a5deebe35582ec2f014945cafdfb33596f11a6e125d419a7123c616f97e31513c267229c088a4445b3ea1e94253b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://raw.githubusercontent.com/Fuzss/modresources/main/maven/fuzs/forgeconfigapiport/forgeconfigapiport-fabric/26.3.1/forgeconfigapiport-fabric-26.3.1.jar"
+      ],
+      "fileSize": 609574
+    },
+    {
+      "path": "mods/geckolib-fabric-26.3-5.5.7.jar",
+      "hashes": {
+        "sha1": "064ad66ea62bcf3fd0e89a719843b1a06c81925c",
+        "sha512": "c7c89bd6c5f2801ef1575e2e1212202f5a3eff480d73503beff12b1d60dfb751112fccf36e36c243b26b6b492261cef12d8b2c1a92a734bb0b621daa8c158fc5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/kSxHvs99/geckolib-fabric-26.3-5.5.7.jar"
+      ],
+      "fileSize": 1191230
+    },
+    {
+      "path": "mods/jei-26.3-fabric-31.9.0.58.jar",
+      "hashes": {
+        "sha1": "145e8b52dfeabe2d9f1081b98a0682e501ecf2fb",
+        "sha512": "cdf5257d2b83f24554291ce39ff06e5b9c30b90c12136be02f8777db4b98beace315c82e1ec6e27553c442cd2ad1fb9f77442235b5ce3183185a2c47dac5adbb"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/QfoQJyPO/jei-26.3-fabric-31.9.0.58.jar"
+      ],
+      "fileSize": 2371992
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "hashes": {
+        "sha1": "7d861470d63fdbf22e8080b21d8490143cc41d9e",
+        "sha512": "90030a9f642c254ea954588b66c78ae4c65246a8c14148b23cde144d031d24dff09f4e14271ca9de78af9210165536d51b306144f442d75c2efa27517a083e0e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/dtWC90iB/versions/8Z6HSCVW/mcw-furniture-3.4.2-mc26.3fabric.jar"
+      ],
+      "fileSize": 2351343
+    },
+    {
+      "path": "mods/mega_showdown-fabric-1.3.1+1.8.2+26.3-dev.1.jar",
+      "hashes": {
+        "sha1": "850efdbbcc8a4133ea7b12c82870729416947581",
+        "sha512": "e8b2b5207a3c0fb0df34b7ab2fc1ac37903b1594be80629f87366f2168b7a1592e64dbff765aede910208aa0c28cbe04c32c3ebeb03ac180e69677003482f77f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/download/mega-1.3.1-26.3-dev.1/mega_showdown-fabric-1.3.1%2B1.8.2%2B26.3-dev.1.jar"
+      ],
+      "fileSize": 20866132
+    },
+    {
+      "path": "mods/midnightlib-1.9.3+26.3-fabric.jar",
+      "hashes": {
+        "sha1": "2c0e2ba8a9a2b66729b6074325b40a901740238b",
+        "sha512": "2b5c5ed195d44d97dd6fafdb8583d1d883f10303c0cde331da72c6004f88cf27207167aaf77f0c692113399db42f616d1174144671898a25dfa69e9525135b8b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/codAaoxh/versions/wJeXgIoa/midnightlib-fabric-1.9.3%2B26.3-rc-2.jar"
+      ],
+      "fileSize": 60602
+    },
+    {
+      "path": "mods/modmenu-21.0.0.jar",
+      "hashes": {
+        "sha1": "66ec40f1cd0c037ddca2b5fc6b4b976d479c18e8",
+        "sha512": "588c0c557963f4778572ee81bfafc190b332c26d5926c5fe7e3e1614dcf8e14f58e3bc80a97694521dd05907e9753a7c8575048ea769e4dbf40a3db74a4e2606"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/kyy7dbrZ/modmenu-21.0.0.jar"
+      ],
+      "fileSize": 856779
+    },
+    {
+      "path": "mods/owo-lib-0.13.1+26.3.jar",
+      "hashes": {
+        "sha1": "561d31a53758e8b0a87575ef52d6ecdb9156ccc4",
+        "sha512": "e04facfd8904272b3dd6ebe82cf248a2b2d96edd8ffec27aad7508faf9ad8a1eb9148949174a6fa8725db339d61551bc107887d671b2b10941b80fc172cff635"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/roggy666/owo-lib-26.3/releases/download/Fabric-26.3/owo-lib-0.13.1%2B26.3.jar"
+      ],
+      "fileSize": 2272907
+    },
+    {
+      "path": "mods/rctapi-fabric-26.3-0.16.2-beta-mc26.3-dev.public1-dev-shadow.jar",
+      "hashes": {
+        "sha1": "6f77448b2b67fc65a32aac3437d4305218481f99",
+        "sha512": "4ca92e62dbd59db3f016cdae1c2563b5edd6041ccf4580867a05a2b300f18baa66ecfcc2435c0645db79328235048575e639af7700c6d8e02d472f75e5e645d6"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/rctapi-26.3-fabric-port/releases/download/rctapi-0.16.2-26.3-public.1/rctapi-fabric-26.3-0.16.2-beta-mc26.3-dev.public1-dev-shadow.jar"
+      ],
+      "fileSize": 266332
+    },
+    {
+      "path": "mods/rctmod-fabric-26.3-0.19.2-beta-mc26.3-dev.public1-dev-installable.jar",
+      "hashes": {
+        "sha1": "4cdd3e972dc31bb86bedc57394cd5da8ab89bb4a",
+        "sha512": "8c2f8f3c721a190ca8dc91351899d35ff0024dca69fc65c4abfa6579be4778461f3b622424a06946fc207ccfd66c1e1a5c44a13c71f00de07af29ec432a29b7e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/download/rctmod-0.19.2-26.3-public.1/rctmod-fabric-26.3-0.19.2-beta-mc26.3-dev.public1-dev-installable.jar"
+      ],
+      "fileSize": 7498144
+    },
+    {
+      "path": "mods/repurposed-structures-7.8.4+26.3-fabric.jar",
+      "hashes": {
+        "sha1": "e605070baeb5903efabf385dd64d794ae8eb947c",
+        "sha512": "11577b1ff40e92e8b9ef9ac3a8307fdbbbf0feb31b3f16e96abca7f6dc57a03a1a377d35d7df6961aeda7e31862ec552ae72eba91512da7a86f87dc54aa5985d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/muf0XoRe/versions/9jHXeIeI/repurposed_structures-7.8.4%2B26.3-fabric.jar"
+      ],
+      "fileSize": 8911387
+    }
+  ],
+  "dependencies": {
+    "minecraft": "26.3",
+    "fabric-loader": "0.19.5"
+  }
+}
