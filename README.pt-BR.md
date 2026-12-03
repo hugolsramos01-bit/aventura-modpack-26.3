@@ -4,7 +4,7 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-Baixe o arquivo `.mrpack` nas Releases deste repositório e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.1) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 Modrinth, GitHub e repositório Maven da Fuzs; os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto

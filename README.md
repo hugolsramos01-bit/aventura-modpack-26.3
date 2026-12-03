@@ -15,7 +15,7 @@
 
 ## Install
 
-Download the experimental `.mrpack` from this repository's Releases and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.1) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth, GitHub and the Fuzs Maven
 repository. Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
