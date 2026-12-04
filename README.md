@@ -13,13 +13,12 @@
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
 >
-> **Known issue in public.1:** an external client rejected the trainer-data
-> snapshot; the Trainer Card and trainer information may be incomplete. A
-> corrected RCT build is under test.
+> **Use public.2 or newer.** The earlier public.1 candidate had trainer-data
+> synchronization and missing ambient sound reference issues.
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.1) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth, GitHub and the Fuzs Maven
 repository. Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -50,11 +49,12 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public1.mrpack
+python build.py             # creates dist/aventura-26.3-public2.mrpack
 ```
 
-The exact locked 19-JAR set was checked in a disposable loopback-only server,
-which started a new world and loaded trainers. That test had no connected
-player. Client import, a real raid and authenticated multiplayer remain to be
-validated for the final pack. Report issues with the exact versions, steps and
-relevant logs, excluding account details and private files.
+The exact locked 19-JAR set was checked with an external offline client and a
+disposable loopback-only dedicated server. The client connected, confirmed
+loading 1,559 trainer records, and did not report missing private voice paths.
+This used a manually assembled test instance, not an actual `.mrpack` import.
+A real raid and authenticated multiplayer remain to be validated. Report
+issues with the exact versions, steps and logs, excluding private information.
