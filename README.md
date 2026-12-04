@@ -12,6 +12,10 @@
 > pre-release ports and is not endorsed by the original projects. Back up worlds
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
+>
+> **Known issue in public.1:** an external client rejected the trainer-data
+> snapshot; the Trainer Card and trainer information may be incomplete. A
+> corrected RCT build is under test.
 
 ## Install
 
