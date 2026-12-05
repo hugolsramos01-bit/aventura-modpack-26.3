@@ -4,10 +4,11 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-**Use a public.2 ou posterior.** A public.1 apresentava falha de sincronização
-dos treinadores e referências a sons ambientes ausentes.
+**Use a public.3 ou posterior.** A public.1 apresentava falha de sincronização
+dos treinadores e referências a sons ambientes ausentes; a public.2 podia
+derrubar o cliente ao renderizar um treinador com ID inválido.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.3) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -25,12 +26,12 @@ variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI e Mod Menu estão marcados como exclusivos do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.2 |
+| Port | Versão incluída na public.3 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.1 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
 | Raid Dens | 0.14.4 · 26.3 dev.3 |
-| RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.2 |
+| RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
 | Addon Aventura | 0.7.0 dev.1, variante Macaw |
 
@@ -38,13 +39,14 @@ Essas são as versões fixadas pelo pacote; versões mais novas não devem ser
 consideradas compatíveis automaticamente. A lista completa e os hashes estão
 em `modrinth.index.json`.
 
-Em 5 de dezembro de 2026, o Prism Launcher 12.0.0 importou o `.mrpack` da
+Em 5 de dezembro de 2026, o Prism Launcher 12.0.0 importou o `.mrpack` public.2 da
 release do GitHub em uma instância separada. Os 19 JARs baixados conferiram em
 tamanho, SHA-1 e SHA-512. Em teste anterior, um cliente offline externo entrou em um servidor descartável com os 19 JARs e
 confirmou o carregamento de 1.559 treinadores, sem avisos de sons privados
 ausentes. Aquela instância foi montada manualmente. Em seguida, a instância
-importada pelo Prism também conectou a um servidor local offline, recebeu os
-treinadores e permitiu escolher Bulbasaur. Uma batalha completa contra
+public.2 importada pelo Prism também conectou a um servidor local offline, recebeu os
+treinadores e permitiu escolher Bulbasaur. Uma cópia com o RCT public.3 também renderizou um treinador com ID inválido
+sem crashar. Uma batalha completa contra
 treinador, Mega Evolução, raid real e multiplayer autenticado ainda precisam
 ser testados nessa instalação. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
@@ -52,4 +54,4 @@ para licenças, créditos e detalhes de cada projeto.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public2.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public3.mrpack`.

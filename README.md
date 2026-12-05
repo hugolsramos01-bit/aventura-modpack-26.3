@@ -13,12 +13,13 @@
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
 >
-> **Use public.2 or newer.** The earlier public.1 candidate had trainer-data
-> synchronization and missing ambient sound reference issues.
+> **Use public.3 or newer.** The earlier public.1 candidate had trainer-data
+> synchronization and missing ambient sound reference issues; public.2 could
+> crash when rendering an NPC with a malformed trainer ID.
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.3) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
 raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -45,12 +46,12 @@ the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
 
-| Included port | Version in public.2 |
+| Included port | Version in public.3 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.1 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
 | Raid Dens | 0.14.4 · 26.3 dev.3 |
-| RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.2 |
+| RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
 | Aventura addon | 0.7.0 dev.1, Macaw profile |
 
@@ -67,17 +68,18 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public2.mrpack
+python build.py             # creates dist/aventura-26.3-public3.mrpack
 ```
 
-On 5 December 2026, Prism Launcher 12.0.0 imported the published `.mrpack`
+On 5 December 2026, Prism Launcher 12.0.0 imported the published public.2 `.mrpack`
 from GitHub into a separate instance. All 19 downloaded JARs matched the
-manifest's sizes, SHA-1 and SHA-512 hashes. The exact locked set was also checked with an external offline client and a
+manifest's sizes, SHA-1 and SHA-512 hashes. The public.2 set was also checked with an external offline client and a
 disposable loopback-only dedicated server. The client connected, confirmed
 loading 1,559 trainer records, and did not report missing private voice paths.
 The earlier connection check used a manually assembled instance. A second
 offline loopback check used the instance imported by Prism: it connected,
 received the trainer snapshot and selected Bulbasaur in the starter screen.
-This does not validate a complete trainer battle, Mega Evolution, a real raid
+A separate copy with the public.3 RCT JAR rendered a malformed-ID trainer
+without crashing. This does not validate a complete trainer battle, Mega Evolution, a real raid
 or authenticated multiplayer. Report
 issues with the exact versions, steps and logs, excluding private information.

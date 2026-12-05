@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0-dev.public2",
+  "versionId": "0.7.0-dev.public3",
   "name": "Aventura · Cobblemon 26.3 (Experimental)",
   "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
   "files": [
@@ -261,19 +261,19 @@
       "fileSize": 266332
     },
     {
-      "path": "mods/rctmod-fabric-26.3-0.19.2-beta-mc26.3-dev.public2-dev-installable.jar",
+      "path": "mods/rctmod-fabric-26.3-0.19.2-beta-mc26.3-dev.public3-dev-installable.jar",
       "hashes": {
-        "sha1": "797fff725a366dc022ef90f3a37a287d2c610b91",
-        "sha512": "47808bee0479e47c087755d00cf297fbe02ea0fbaf813fd85c4b3ec5104e5afca2719af955d7ed742e3c13206cd88b83b141792ec84160ecad9d1a58b82cc477"
+        "sha1": "af57f941a28f247ad7a55260a3ebacf4c0390842",
+        "sha512": "d1eed64a2f54fa62ad649a9a54564262239679794a0314f529d4e819d0151446b857c212b4f852264b96bf04cfca1aca53773421f0175255f7945873894a849b"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/download/rctmod-0.19.2-26.3-public.2/rctmod-fabric-26.3-0.19.2-beta-mc26.3-dev.public2-dev-installable.jar"
+        "https://github.com/hugolsramos01-bit/rctmod-26.3-fabric-port/releases/download/rctmod-0.19.2-26.3-public.3/rctmod-fabric-26.3-0.19.2-beta-mc26.3-dev.public3-dev-installable.jar"
       ],
-      "fileSize": 7498733
+      "fileSize": 7498777
     },
     {
       "path": "mods/repurposed-structures-7.8.4+26.3-fabric.jar",
