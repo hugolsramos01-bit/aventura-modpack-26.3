@@ -47,8 +47,10 @@ ausentes. Aquela instância foi montada manualmente. Em seguida, a instância
 public.2 importada pelo Prism também conectou a um servidor local offline, recebeu os
 treinadores e permitiu escolher Bulbasaur. O `.mrpack` public.3 também foi importado no Prism e seus 19 JARs passaram
 na verificação de hashes. Uma cópia com o RCT public.3 também renderizou um treinador com ID inválido
-sem crashar. Uma batalha completa contra
-treinador, Mega Evolução, raid real e multiplayer autenticado ainda precisam
+sem crashar. No cliente public.3 importado, também escolhemos um inicial,
+iniciamos uma batalha contra treinadora, executamos um golpe, vimos a resposta
+adversária e desistimos. Vitória contra treinador, Mega Evolução, raid real e
+multiplayer autenticado ainda precisam
 ser testados nessa instalação. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 para licenças, créditos e detalhes de cada projeto.

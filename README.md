@@ -81,6 +81,8 @@ offline loopback check used the instance imported by Prism: it connected,
 received the trainer snapshot and selected Bulbasaur in the starter screen.
 The published public.3 `.mrpack` was also imported in Prism and its 19
 downloaded JARs matched the manifest hashes. A separate copy with the public.3 RCT JAR rendered a malformed-ID trainer
-without crashing. This does not validate a complete trainer battle, Mega Evolution, a real raid
+without crashing. The imported public.3 client also selected a starter,
+started an RCT trainer battle, played one move, observed the opponent response
+and forfeited. This does not validate a trainer victory, Mega Evolution, a real raid
 or authenticated multiplayer. Report
 issues with the exact versions, steps and logs, excluding private information.
