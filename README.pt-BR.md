@@ -9,7 +9,7 @@ dos treinadores e referências a sons ambientes ausentes.
 
 Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
-Modrinth, GitHub e repositório Maven da Fuzs; os JARs não estão dentro do
+CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
 não presumimos que o CurseForge o aceite. Esta distribuição pelo GitHub não
 significa que o modpack tenha sido aprovado nas plataformas.

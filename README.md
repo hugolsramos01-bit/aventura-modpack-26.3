@@ -20,8 +20,8 @@
 
 Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.2) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
-be able to fetch the pinned downloads from Modrinth, GitHub and the Fuzs Maven
-repository. Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
+be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
+raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
 25**. This is a direct GitHub distribution, not a claim that the pack has been
 approved for publication on Modrinth or CurseForge. CurseForge's local ZIP
 format is different; importing `.mrpack` in CurseForge is not assumed to work.
