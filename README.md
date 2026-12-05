@@ -26,6 +26,12 @@ repository. Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
 approved for publication on Modrinth or CurseForge. CurseForge's local ZIP
 format is different; importing `.mrpack` in CurseForge is not assumed to work.
 
+For example, in Prism Launcher choose **Add Instance → Import**, select the
+downloaded `.mrpack` and finish the import. Prism may warn that some downloads
+are hosted outside Modrinth and CurseForge; review their sources before deciding
+whether to continue. The launcher downloads the mods and Minecraft files, so an
+internet connection and a Microsoft account for normal play are needed.
+
 On a dedicated server, install the server-supported mods from the same lock;
 JEI and Mod Menu are marked client-only in this manifest. All players and the
 server must use matching builds. Back up existing worlds before upgrading.
@@ -38,6 +44,18 @@ Battles, Mega Showdown, RCT API, RCT Mod and their dependencies. It references
 the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
+
+| Included port | Version in public.2 |
+| --- | --- |
+| Cobblemon | 1.8.4 · 26.3 dev.1 |
+| Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
+| Raid Dens | 0.14.4 · 26.3 dev.3 |
+| RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.2 |
+| Mega Showdown | 1.3.1 · 26.3 dev.2 |
+| Aventura addon | 0.7.0 dev.1, Macaw profile |
+
+These are the versions pinned by this pack, not a promise that arbitrary newer
+builds work together. See `modrinth.index.json` for every file and hash.
 
 This public profile does not include the separately supplied private Pokémon
 voices. The optional [ambient sound guide](https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/blob/fabric/26.3-cobblemon-1.8.4/docs/custom-pokemon-ambience.md)
@@ -52,9 +70,14 @@ python verify_downloads.py  # downloads each pinned file and checks its hashes
 python build.py             # creates dist/aventura-26.3-public2.mrpack
 ```
 
-The exact locked 19-JAR set was checked with an external offline client and a
+On 5 December 2026, Prism Launcher 12.0.0 imported the published `.mrpack`
+from GitHub into a separate instance. All 19 downloaded JARs matched the
+manifest's sizes, SHA-1 and SHA-512 hashes. The exact locked set was also checked with an external offline client and a
 disposable loopback-only dedicated server. The client connected, confirmed
 loading 1,559 trainer records, and did not report missing private voice paths.
-This used a manually assembled test instance, not an actual `.mrpack` import.
-A real raid and authenticated multiplayer remain to be validated. Report
+The earlier connection check used a manually assembled instance. A second
+offline loopback check used the instance imported by Prism: it connected,
+received the trainer snapshot and selected Bulbasaur in the starter screen.
+This does not validate a complete trainer battle, Mega Evolution, a real raid
+or authenticated multiplayer. Report
 issues with the exact versions, steps and logs, excluding private information.

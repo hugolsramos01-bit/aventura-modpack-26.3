@@ -14,15 +14,39 @@ arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portan
 não presumimos que o CurseForge o aceite. Esta distribuição pelo GitHub não
 significa que o modpack tenha sido aprovado nas plataformas.
 
+No Prism Launcher, por exemplo, escolha **Adicionar instância → Importar**,
+selecione o `.mrpack` baixado e conclua a importação. O Prism pode avisar que
+alguns arquivos estão hospedados fora do Modrinth e CurseForge: confira as
+fontes antes de decidir se deseja continuar. O launcher baixa os mods e os
+arquivos do jogo; são necessários internet e uma conta Microsoft para jogar.
+
 Use exatamente os mesmos builds no cliente e no servidor. O perfil contém a
 variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI e Mod Menu estão marcados como exclusivos do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-Um cliente offline externo entrou em um servidor descartável com os 19 JARs e
+| Port | Versão incluída na public.2 |
+| --- | --- |
+| Cobblemon | 1.8.4 · 26.3 dev.1 |
+| Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
+| Raid Dens | 0.14.4 · 26.3 dev.3 |
+| RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.2 |
+| Mega Showdown | 1.3.1 · 26.3 dev.2 |
+| Addon Aventura | 0.7.0 dev.1, variante Macaw |
+
+Essas são as versões fixadas pelo pacote; versões mais novas não devem ser
+consideradas compatíveis automaticamente. A lista completa e os hashes estão
+em `modrinth.index.json`.
+
+Em 5 de dezembro de 2026, o Prism Launcher 12.0.0 importou o `.mrpack` da
+release do GitHub em uma instância separada. Os 19 JARs baixados conferiram em
+tamanho, SHA-1 e SHA-512. Em teste anterior, um cliente offline externo entrou em um servidor descartável com os 19 JARs e
 confirmou o carregamento de 1.559 treinadores, sem avisos de sons privados
-ausentes. A instância foi montada manualmente; a importação do `.mrpack`, uma
-raid real e o multiplayer autenticado ainda precisam ser testados. Veja o
+ausentes. Aquela instância foi montada manualmente. Em seguida, a instância
+importada pelo Prism também conectou a um servidor local offline, recebeu os
+treinadores e permitiu escolher Bulbasaur. Uma batalha completa contra
+treinador, Mega Evolução, raid real e multiplayer autenticado ainda precisam
+ser testados nessa instalação. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 para licenças, créditos e detalhes de cada projeto.
 
