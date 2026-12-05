@@ -45,7 +45,8 @@ tamanho, SHA-1 e SHA-512. Em teste anterior, um cliente offline externo entrou e
 confirmou o carregamento de 1.559 treinadores, sem avisos de sons privados
 ausentes. Aquela instância foi montada manualmente. Em seguida, a instância
 public.2 importada pelo Prism também conectou a um servidor local offline, recebeu os
-treinadores e permitiu escolher Bulbasaur. Uma cópia com o RCT public.3 também renderizou um treinador com ID inválido
+treinadores e permitiu escolher Bulbasaur. O `.mrpack` public.3 também foi importado no Prism e seus 19 JARs passaram
+na verificação de hashes. Uma cópia com o RCT public.3 também renderizou um treinador com ID inválido
 sem crashar. Uma batalha completa contra
 treinador, Mega Evolução, raid real e multiplayer autenticado ainda precisam
 ser testados nessa instalação. Veja o
