@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0-dev.public3",
+  "versionId": "0.7.0-dev.public4",
   "name": "Aventura · Cobblemon 26.3 (Experimental)",
   "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
   "files": [
@@ -81,19 +81,19 @@
       "fileSize": 2292245
     },
     {
-      "path": "mods/cobblemonraiddens-fabric-0.14.4+1.8.4+26.3-dev.3.jar",
+      "path": "mods/cobblemonraiddens-fabric-0.14.4+1.8.4+26.3-dev.4.jar",
       "hashes": {
-        "sha1": "add115de1b85e7c7063f8878a2c2be42250bb235",
-        "sha512": "0b2cc796988544881999efd62f1624603ef32e9035f811df7cb7ca65037c32c080b14adec86762f6acde40a60f15ca5150afd6cff7c6a9f58a4c3b17bc4f791a"
+        "sha1": "adedddb7850b3308efc07511d097750999d00f27",
+        "sha512": "3a7f48ab4240646997dd6aa604e016223dd8e6954aa881206b18c5c63778b9e305932e6c824ac63da9af0431ac9cd1abfe6248455365fe2b021241d08c378e80"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/download/raiddens-0.14.4-26.3-dev.3/cobblemonraiddens-fabric-0.14.4%2B1.8.4%2B26.3-dev.3.jar"
+        "https://github.com/hugolsramos01-bit/cobblemon-raiddens-26.3-fabric-port/releases/download/raiddens-0.14.4-26.3-dev.4/cobblemonraiddens-fabric-0.14.4+1.8.4+26.3-dev.4.jar"
       ],
-      "fileSize": 2952734
+      "fileSize": 2952868
     },
     {
       "path": "mods/fabric-api-0.162.0+26.3.jar",

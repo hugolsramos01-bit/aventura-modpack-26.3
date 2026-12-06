@@ -4,11 +4,12 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-**Use a public.3 ou posterior.** A public.1 apresentava falha de sincronização
+**Use a public.4 ou posterior.** A public.1 apresentava falha de sincronização
 dos treinadores e referências a sons ambientes ausentes; a public.2 podia
-derrubar o cliente ao renderizar um treinador com ID inválido.
+derrubar o cliente ao renderizar um treinador com ID inválido. A public.3 usava
+Raid Dens dev.3, que podia falhar ao iniciar uma raid pelo covil.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.3) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.4) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -26,11 +27,11 @@ variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI e Mod Menu estão marcados como exclusivos do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.3 |
+| Port | Versão incluída na public.4 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.1 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
-| Raid Dens | 0.14.4 · 26.3 dev.3 |
+| Raid Dens | 0.14.4 · 26.3 dev.4 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
 | Addon Aventura | 0.7.0 dev.1, variante Macaw |
@@ -49,12 +50,14 @@ treinadores e permitiu escolher Bulbasaur. O `.mrpack` public.3 também foi impo
 na verificação de hashes. Uma cópia com o RCT public.3 também renderizou um treinador com ID inválido
 sem crashar. No cliente public.3 importado, também escolhemos um inicial,
 iniciamos uma batalha contra treinadora, executamos um golpe, vimos a resposta
-adversária e desistimos. Vitória contra treinador, Mega Evolução, raid real e
-multiplayer autenticado ainda precisam
-ser testados nessa instalação. Veja o
+adversária e desistimos. O conjunto public.4 com Raid Dens dev.4 também conectou
+em cliente e servidor externos offline. A interação com o covil e a exigência
+de chave passaram separadamente em GameTest de cliente e servidor dedicado.
+A importação do `.mrpack` public.4, vitória contra treinador, Mega e raid completa
+nesse pacote e multiplayer autenticado ainda precisam ser testados. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 para licenças, créditos e detalhes de cada projeto.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public3.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public4.mrpack`.
