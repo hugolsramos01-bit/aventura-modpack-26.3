@@ -65,3 +65,5 @@ arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public5.mrpac
 ## Validação da public.5
 
 O Cobblemon dev.2 corrige um crash do sensor de defesa de Pokémon do jogador observado ao iniciar uma raid. O JAR instalável exato passou em um GameTest de cliente e servidor dedicado que abriu a batalha e verificou a memória da IA; também iniciou em um servidor offline separado com os demais mods de servidor da public.4. Isso não valida uma raid completa, vitória contra treinador, Mega Evolução ou multiplayer autenticado na public.5. O `.mrpack` public.5 ainda não foi importado em um launcher.
+
+Um GameTest separado do Mega Showdown usou posteriormente o JAR exato do Cobblemon da public.5, conferido por SHA-256. Ele passou pela Mega Evolução na interface e rede de batalha, turno no Showdown, vitória e reversão na equipe. O código e ambiente de desenvolvimento do Mega Showdown foram testados isoladamente, sem todos os mods do pacote public.5 instalado.

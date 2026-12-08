@@ -94,3 +94,5 @@ issues with the exact versions, steps and logs, excluding private information.
 ## public.5 validation
 
 Cobblemon dev.2 fixes an owned Pokémon defense sensor crash observed while starting a raid. The exact installable Cobblemon JAR passed a client/dedicated-server GameTest that opened a raid battle and checked the battler’s AI memory; it also started in a separate offline server with the other public.4 server mods. This does not establish a complete raid, trainer victory, Mega Evolution or authenticated multiplayer in public.5. The public.5 `.mrpack` has not yet been imported in a launcher.
+
+A separate Mega Showdown development GameTest subsequently used the exact public.5 Cobblemon JAR (SHA-256 verified). It exercised Mega Evolution through the battle interface and network, a Showdown turn, victory and party reversion. The Mega Showdown source/runtime was tested in isolation rather than as the complete public.5 installed modpack.
