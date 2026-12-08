@@ -1,24 +1,24 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0-dev.public4",
+  "versionId": "0.7.0-dev.public5",
   "name": "Aventura · Cobblemon 26.3 (Experimental)",
   "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
   "files": [
     {
       "path": "mods/Cobblemon-fabric-1.8.4+26.3.jar",
       "hashes": {
-        "sha1": "3e88780eee012c8c822b7042b0179c6f8050b07c",
-        "sha512": "bafe3eb73c6e4ddf104e5206da9329e2df2c11ed2bc5b592e8538184966d73d1cee749ba2a0dcde265b8442ef3e6aaac0ca3047a166b45eebd8680a47e65e7fc"
+        "sha1": "391dd57f5e8c42bed0a3fb0a7685c87fd5a91837",
+        "sha512": "2fbf8cb5310cf9d4d1360c04bc68c5df6d4957ac57e6a2e31e369772d79aac6d7d03b654473dd808f2efd3cf56436eebbd25b42c0bdf12b5c589a0a1c9361232"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/download/cobblemon-1.8.4-26.3-dev.1/Cobblemon-fabric-1.8.4%2B26.3.jar"
+        "https://github.com/hugolsramos01-bit/cobblemon-26.3-fabric-port/releases/download/cobblemon-1.8.4-26.3-dev.2/Cobblemon-fabric-1.8.4%2B26.3.jar"
       ],
-      "fileSize": 158613761
+      "fileSize": 158613909
     },
     {
       "path": "mods/accessories-fabric-1.4.3-beta+26.3.jar",

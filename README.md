@@ -13,14 +13,14 @@
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
 >
-> **Use public.4 or newer.** The earlier public.1 candidate had trainer-data
+> **Use public.5 or newer.** The earlier public.1 candidate had trainer-data
 > synchronization and missing ambient sound reference issues; public.2 could
 > crash when rendering an NPC with a malformed trainer ID. Public.3 used Raid
 > Dens dev.3, whose crystal interaction could fail to start a raid.
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.4) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
 raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -47,9 +47,9 @@ the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
 
-| Included port | Version in public.4 |
+| Included port | Version in public.5 |
 | --- | --- |
-| Cobblemon | 1.8.4 · 26.3 dev.1 |
+| Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
 | Raid Dens | 0.14.4 · 26.3 dev.4 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
@@ -69,7 +69,7 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public4.mrpack
+python build.py             # creates dist/aventura-26.3-public5.mrpack
 ```
 
 On 5 December 2026, Prism Launcher 12.0.0 imported the published public.2 `.mrpack`
@@ -90,3 +90,7 @@ separately in a client/dedicated-server GameTest. Import of the public.4
 `.mrpack`, trainer victory, Mega Evolution and a complete raid in this pack,
 and authenticated multiplayer remain unverified. Report
 issues with the exact versions, steps and logs, excluding private information.
+
+## public.5 validation
+
+Cobblemon dev.2 fixes an owned Pokémon defense sensor crash observed while starting a raid. The exact installable Cobblemon JAR passed a client/dedicated-server GameTest that opened a raid battle and checked the battler’s AI memory; it also started in a separate offline server with the other public.4 server mods. This does not establish a complete raid, trainer victory, Mega Evolution or authenticated multiplayer in public.5. The public.5 `.mrpack` has not yet been imported in a launcher.

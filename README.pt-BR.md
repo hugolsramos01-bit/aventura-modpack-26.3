@@ -4,12 +4,12 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-**Use a public.4 ou posterior.** A public.1 apresentava falha de sincronização
+**Use a public.5 ou posterior.** A public.1 apresentava falha de sincronização
 dos treinadores e referências a sons ambientes ausentes; a public.2 podia
 derrubar o cliente ao renderizar um treinador com ID inválido. A public.3 usava
 Raid Dens dev.3, que podia falhar ao iniciar uma raid pelo covil.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.4) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -27,9 +27,9 @@ variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI e Mod Menu estão marcados como exclusivos do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.4 |
+| Port | Versão incluída na public.5 |
 | --- | --- |
-| Cobblemon | 1.8.4 · 26.3 dev.1 |
+| Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
 | Raid Dens | 0.14.4 · 26.3 dev.4 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
@@ -60,4 +60,8 @@ para licenças, créditos e detalhes de cada projeto.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public4.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public5.mrpack`.
+
+## Validação da public.5
+
+O Cobblemon dev.2 corrige um crash do sensor de defesa de Pokémon do jogador observado ao iniciar uma raid. O JAR instalável exato passou em um GameTest de cliente e servidor dedicado que abriu a batalha e verificou a memória da IA; também iniciou em um servidor offline separado com os demais mods de servidor da public.4. Isso não valida uma raid completa, vitória contra treinador, Mega Evolução ou multiplayer autenticado na public.5. O `.mrpack` public.5 ainda não foi importado em um launcher.
