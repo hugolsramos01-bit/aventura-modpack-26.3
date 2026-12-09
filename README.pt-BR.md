@@ -58,6 +58,34 @@ nesse pacote e multiplayer autenticado ainda precisam ser testados. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 para licenças, créditos e detalhes de cada projeto.
 
+## Roteiro curto de teste da public.6
+
+Use uma instância separada e crie um mundo de teste com comandos habilitados.
+Anote o resultado de cada etapa e guarde `logs/latest.log` se houver erro.
+
+1. **Instalação e inicial:** importe a public.6 no Prism, abra o jogo, crie o
+   mundo e escolha um Pokémon inicial. Confira se ele aparece na equipe e pode
+   ser colocado para fora e recolhido.
+2. **Treinador:** encontre um treinador, comece uma batalha, use golpes até
+   vencer e confira se o jogo continua funcionando e se o resultado foi
+   registrado. Anote qualquer recompensa recebida.
+3. **Mega:** em criativo, prepare um Pokémon capaz de Mega Evoluir, sua
+   respectiva Mega Stone e o acessório necessário. Em batalha, ative a Mega
+   Evolução, vença e confira se o Pokémon volta à forma normal depois.
+4. **Raid:** encontre um covil ou, com comandos habilitados, use as coordenadas
+   inteiras `X Y Z` de um local livre no comando
+   `/crd dens X Y Z boss cobblemonraiddens:zubat`. Interaja com o cristal,
+   desafie o chefe e complete a batalha; confira captura/recompensa e retorno.
+   Faça o teste sozinho primeiro.
+5. **Com um amigo, quando possível:** ambos devem usar os mesmos builds. Entrem
+   no mesmo covil, iniciem e concluam uma raid e confiram recompensas e retorno
+   para os dois; testem reconexão se alguém cair durante a atividade.
+
+Se falhar, informe a etapa, o que aconteceu e a versão do pacote; envie o
+`latest.log` e, se houver, o arquivo da pasta `crash-reports`. Esses passos
+registram observações do pacote instalado e complementam os GameTests descritos
+abaixo. O Jade não faz parte deste pacote.
+
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
 arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public6.mrpack`.
