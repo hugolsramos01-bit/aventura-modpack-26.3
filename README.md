@@ -111,4 +111,6 @@ On 9 December 2026, Prism Launcher 12.0.0 imported the published public.6 `.mrpa
 
 ## public.7 connection fix
 
-Public.6 incorrectly marked JEI client-only. With an exact 17-mod public.6 server, the Prism-imported client disconnected during recipe synchronization when JEI accessed an unbound vanilla item tag. Adding the same JEI JAR to the disposable loopback server allowed that client to stay connected and receive 1,559 trainer records. Public.7 marks JEI required on both sides. Its 18 server-supported JARs match the tested server set; the public.7 `.mrpack` has not yet been imported and authenticated multiplayer, complete raids and gameplay remain unverified.
+Public.6 incorrectly marked JEI client-only. With an exact 17-mod public.6 server, the Prism-imported client disconnected during recipe synchronization when JEI accessed an unbound vanilla item tag. Adding the same JEI JAR to the disposable loopback server allowed that client to stay connected and receive 1,559 trainer records. Public.7 marks JEI required on both sides.
+
+On 9 December 2026, Prism Launcher 12.0.0 imported the public.7 `.mrpack`; all 19 client JARs matched the manifest hashes. The imported client connected to a disposable offline server with the exact 18 server JARs, received 1,559 trainer records, selected a starter and started a trainer battle. The session ended before a trainer victory was confirmed. A complete raid, Mega Evolution in this exact installed pack, and authenticated multiplayer remain unverified.
