@@ -73,53 +73,14 @@ python verify_downloads.py  # downloads each pinned file and checks its hashes
 python build.py             # creates dist/aventura-26.3-public8.mrpack
 ```
 
-On 5 December 2026, Prism Launcher 12.0.0 imported the published public.2 `.mrpack`
-from GitHub into a separate instance. All 19 downloaded JARs matched the
-manifest's sizes, SHA-1 and SHA-512 hashes. The public.2 set was also checked with an external offline client and a
-disposable loopback-only dedicated server. The client connected, confirmed
-loading 1,559 trainer records, and did not report missing private voice paths.
-The earlier connection check used a manually assembled instance. A second
-offline loopback check used the instance imported by Prism: it connected,
-received the trainer snapshot and selected Bulbasaur in the starter screen.
-The published public.3 `.mrpack` was also imported in Prism and its 19
-downloaded JARs matched the manifest hashes. A separate copy with the public.3 RCT JAR rendered a malformed-ID trainer
-without crashing. The imported public.3 client also selected a starter,
-started an RCT trainer battle, played one move, observed the opponent response
-and forfeited. The public.4 component set with Raid Dens dev.4 connected in an
-external offline client/server test. The crystal and required-key paths passed
-separately in a client/dedicated-server GameTest. Import of the public.4
-`.mrpack`, trainer victory, Mega Evolution and a complete raid in this pack,
-and authenticated multiplayer remain unverified. Report
-issues with the exact versions, steps and logs, excluding private information.
+## Current validation
 
-## public.5 validation
+| Check | Result and limit |
+| --- | --- |
+| Downloads | All 19 public.8 downloads matched the pinned hashes. Importing the public.8 archive in Prism remains pending. |
+| Starter and trainer | The Prism-imported public.7 client connected to an offline dedicated server, chose a starter and won a trainer battle with a test Pokémon. |
+| Mega Evolution | A client GameTest with the public.7 JARs selected Mega in the battle GUI and checked a turn, victory and reversion. |
+| Raid | Separate offline client/server processes using public.7 and the public.8 Asymmetric fix defeated Zubat and obtained a raid pouch, with a test-only client helper. |
+| Pending | Launcher import of public.8, physical keypress, capture reward, authenticated multiplayer and two-player raids. |
 
-Cobblemon dev.2 fixes an owned Pokémon defense sensor crash observed while starting a raid. The exact installable Cobblemon JAR passed a client/dedicated-server GameTest that opened a raid battle and checked the battler’s AI memory; it also started in a separate offline server with a similar server set that used Mega Showdown dev.1 and also contained two client-only mods. This does not establish a complete raid, trainer victory, Mega Evolution or authenticated multiplayer in public.5. The public.5 `.mrpack` has not yet been imported in a launcher.
-
-A separate Mega Showdown development GameTest subsequently used the exact public.5 Cobblemon JAR (SHA-256 verified). It exercised Mega Evolution through the battle interface and network, a Showdown turn, victory and party reversion. The Mega Showdown source/runtime was tested in isolation rather than as the complete public.5 installed modpack.
-
-A further GameTest loaded the 12 other public.5 mod JARs (hash verified) alongside the exact public Cobblemon JAR and the Mega Showdown development project. Mega Evolution, victory and reversion passed. This still does not verify the installed `.mrpack` or the published Mega Showdown JAR in that scenario. An initial test with Jade 26.3.5, which is not part of the pack, exposed a Raid Dens/Jade startup incompatibility; Jade was removed before this successful test.
-
-## public.6 validation
-
-Public.6 updates Raid Dens to dev.5, fixing its startup incompatibility with Jade. Jade itself is not included. The exact Raid Dens dev.5 JAR and the other public.5 components were loaded with Jade in a Mega Showdown development GameTest, which passed Mega Evolution, victory and reversion. Separately, Raid Dens development tests passed server and client checks with and without Jade. These checks do not verify the installed Mega JAR, a complete raid or authenticated multiplayer.
-
-The published public.6 asset was downloaded again from GitHub and its archive, version ID, 19 unique mod paths and SHA-256 were checked. This is an archive check, not a launcher import.
-
-A disposable offline dedicated server subsequently started and stopped cleanly with exactly the 17 server-supported public.6 JARs, all verified against the manifest SHA-512. No client connected during this startup test.
-
-On 9 December 2026, Prism Launcher 12.0.0 imported the published public.6 `.mrpack` into a separate instance. All 19 downloaded JARs matched the manifest sizes, SHA-1 and SHA-512. Import verification does not by itself validate gameplay.
-
-## public.7 connection fix
-
-Public.6 incorrectly marked JEI client-only. With an exact 17-mod public.6 server, the Prism-imported client disconnected during recipe synchronization when JEI accessed an unbound vanilla item tag. Adding the same JEI JAR to the disposable loopback server allowed that client to stay connected and receive 1,559 trainer records. Public.7 marks JEI required on both sides.
-
-On 9 December 2026, Prism Launcher 12.0.0 imported the public.7 `.mrpack`; all 19 client JARs matched the manifest hashes. The imported client connected to a disposable offline server with the exact 18 server JARs, received 1,559 trainer records and selected a starter. In a follow-up session, it defeated an RCT trainer using a level 100 Charizard created with a command. It also opened a command-created Zubat den and entered its raid arena. The raid battle itself did not start during this automation attempt; this alone does not establish a mod defect. A complete raid, Mega Evolution in this exact installed pack, and authenticated multiplayer remain unverified.
-
-A separate Fabric client GameTest then loaded the 19 public.7 JARs (the Fabric API Maven artifact was checked against the imported JAR). In an integrated test world, Mega Evolution was selected in the battle GUI and the test checked a Showdown turn, victory and reversion. A separate client-to-test-server scenario opened a Zubat den and started a raid battle by sending its challenge packet; key-required and key-free crystal interactions also passed. An initial run logged trainer initialization exceptions in its in-process test server; after the test-only server bridge was initialized earlier, all cases passed and 1,559 trainers registered. Another run invoked the party-send keybind release handler against the boss and opened the battle. This simulates the release handler rather than a physical keypress, and does not test raid victory or rewards. Authenticated multiplayer and full raid completion remain pending.
-
-An extended in-process raid test did not reach its first move: it reported the battle fled. Diagnostics showed the server battle resolving the boss to a client-world entity, consistent with state shared between the test's client and server in one process. This does not establish the behavior of a separate dedicated server; a separate-process raid test is still needed.
-
-## public.8 raid target fix
-
-Public.8 updates Asymmetric Battles to dev.2. In a separate-process offline test using the public.7 mods with this candidate on client and server, a test-only helper opened a Zubat den, chose a move in the GUI, won and selected the item reward. A raid pouch was present in saved player inventory. Public.8 itself still needs launcher import and authenticated multiplayer testing.
+See the [Portuguese test checklist](README.pt-BR.md#roteiro-curto-de-teste-da-public8), the [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) and the [archived validation history](docs/validation-history.md) for details and earlier tests. Report reproducible issues with exact versions, steps and logs after removing private information.
