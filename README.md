@@ -101,8 +101,10 @@ A further GameTest loaded the 12 other public.5 mod JARs (hash verified) alongsi
 
 ## public.6 validation
 
-Public.6 updates Raid Dens to dev.5, fixing its startup incompatibility with Jade. Jade itself is not included. The exact Raid Dens dev.5 JAR and the other public.5 components were loaded with Jade in a Mega Showdown development GameTest, which passed Mega Evolution, victory and reversion. Separately, Raid Dens development tests passed server and client checks with and without Jade. These checks do not verify the public.6 `.mrpack` import, the installed Mega JAR, a complete raid or authenticated multiplayer.
+Public.6 updates Raid Dens to dev.5, fixing its startup incompatibility with Jade. Jade itself is not included. The exact Raid Dens dev.5 JAR and the other public.5 components were loaded with Jade in a Mega Showdown development GameTest, which passed Mega Evolution, victory and reversion. Separately, Raid Dens development tests passed server and client checks with and without Jade. These checks do not verify the installed Mega JAR, a complete raid or authenticated multiplayer.
 
 The published public.6 asset was downloaded again from GitHub and its archive, version ID, 19 unique mod paths and SHA-256 were checked. This is an archive check, not a launcher import.
 
 A disposable offline dedicated server subsequently started and stopped cleanly with exactly the 17 server-supported public.6 JARs, all verified against the manifest SHA-512. No client connected during this startup test.
+
+On 9 December 2026, Prism Launcher 12.0.0 imported the published public.6 `.mrpack` into a separate instance. All 19 downloaded JARs matched the manifest sizes, SHA-1 and SHA-512. Import verification does not by itself validate gameplay.
