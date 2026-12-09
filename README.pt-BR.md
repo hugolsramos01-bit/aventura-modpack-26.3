@@ -64,7 +64,7 @@ arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public6.mrpac
 
 ## Validação da public.5
 
-O Cobblemon dev.2 corrige um crash do sensor de defesa de Pokémon do jogador observado ao iniciar uma raid. O JAR instalável exato passou em um GameTest de cliente e servidor dedicado que abriu a batalha e verificou a memória da IA; também iniciou em um servidor offline separado com os demais mods de servidor da public.4. Isso não valida uma raid completa, vitória contra treinador, Mega Evolução ou multiplayer autenticado na public.5. O `.mrpack` public.5 ainda não foi importado em um launcher.
+O Cobblemon dev.2 corrige um crash do sensor de defesa de Pokémon do jogador observado ao iniciar uma raid. O JAR instalável exato passou em um GameTest de cliente e servidor dedicado que abriu a batalha e verificou a memória da IA; também iniciou em um servidor offline separado com um conjunto semelhante que usava Mega Showdown dev.1 e continha também dois mods exclusivos do cliente. Isso não valida uma raid completa, vitória contra treinador, Mega Evolução ou multiplayer autenticado na public.5. O `.mrpack` public.5 ainda não foi importado em um launcher.
 
 Um GameTest separado do Mega Showdown usou posteriormente o JAR exato do Cobblemon da public.5, conferido por SHA-256. Ele passou pela Mega Evolução na interface e rede de batalha, turno no Showdown, vitória e reversão na equipe. O código e ambiente de desenvolvimento do Mega Showdown foram testados isoladamente, sem todos os mods do pacote public.5 instalado.
 
@@ -75,3 +75,5 @@ Outro GameTest carregou os outros 12 JARs da public.5 (hashes verificados) junto
 A public.6 atualiza o Raid Dens para dev.5, corrigindo a incompatibilidade de inicialização com Jade. O Jade não está incluído. O JAR exato do Raid Dens dev.5 e os demais componentes da public.5 foram carregados com Jade num GameTest de desenvolvimento do Mega Showdown, que passou em Mega Evolução, vitória e reversão. Separadamente, os testes de desenvolvimento do Raid Dens passaram em servidor e cliente com e sem Jade. Essas verificações não validam a importação do `.mrpack` public.6, o JAR instalado do Mega, uma raid completa ou multiplayer autenticado.
 
 O arquivo public.6 publicado foi baixado novamente do GitHub; arquivo, versão, 19 caminhos únicos e SHA-256 foram conferidos. Essa verificação não substitui a importação em um launcher.
+
+Um servidor dedicado offline descartável iniciou e encerrou normalmente com os 17 JARs de servidor exatos da public.6, todos conferidos pelo SHA-512 do manifesto. Nenhum cliente conectou nesse teste de inicialização.

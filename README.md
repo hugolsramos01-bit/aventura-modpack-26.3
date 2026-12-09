@@ -93,7 +93,7 @@ issues with the exact versions, steps and logs, excluding private information.
 
 ## public.5 validation
 
-Cobblemon dev.2 fixes an owned Pokémon defense sensor crash observed while starting a raid. The exact installable Cobblemon JAR passed a client/dedicated-server GameTest that opened a raid battle and checked the battler’s AI memory; it also started in a separate offline server with the other public.4 server mods. This does not establish a complete raid, trainer victory, Mega Evolution or authenticated multiplayer in public.5. The public.5 `.mrpack` has not yet been imported in a launcher.
+Cobblemon dev.2 fixes an owned Pokémon defense sensor crash observed while starting a raid. The exact installable Cobblemon JAR passed a client/dedicated-server GameTest that opened a raid battle and checked the battler’s AI memory; it also started in a separate offline server with a similar server set that used Mega Showdown dev.1 and also contained two client-only mods. This does not establish a complete raid, trainer victory, Mega Evolution or authenticated multiplayer in public.5. The public.5 `.mrpack` has not yet been imported in a launcher.
 
 A separate Mega Showdown development GameTest subsequently used the exact public.5 Cobblemon JAR (SHA-256 verified). It exercised Mega Evolution through the battle interface and network, a Showdown turn, victory and party reversion. The Mega Showdown source/runtime was tested in isolation rather than as the complete public.5 installed modpack.
 
@@ -104,3 +104,5 @@ A further GameTest loaded the 12 other public.5 mod JARs (hash verified) alongsi
 Public.6 updates Raid Dens to dev.5, fixing its startup incompatibility with Jade. Jade itself is not included. The exact Raid Dens dev.5 JAR and the other public.5 components were loaded with Jade in a Mega Showdown development GameTest, which passed Mega Evolution, victory and reversion. Separately, Raid Dens development tests passed server and client checks with and without Jade. These checks do not verify the public.6 `.mrpack` import, the installed Mega JAR, a complete raid or authenticated multiplayer.
 
 The published public.6 asset was downloaded again from GitHub and its archive, version ID, 19 unique mod paths and SHA-256 were checked. This is an archive check, not a launcher import.
+
+A disposable offline dedicated server subsequently started and stopped cleanly with exactly the 17 server-supported public.6 JARs, all verified against the manifest SHA-512. No client connected during this startup test.
