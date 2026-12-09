@@ -13,14 +13,14 @@
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
 >
-> **Use public.5 or newer.** The earlier public.1 candidate had trainer-data
+> **Use public.6 or newer.** The earlier public.1 candidate had trainer-data
 > synchronization and missing ambient sound reference issues; public.2 could
 > crash when rendering an NPC with a malformed trainer ID. Public.3 used Raid
 > Dens dev.3, whose crystal interaction could fail to start a raid.
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
 raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -47,11 +47,11 @@ the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
 
-| Included port | Version in public.5 |
+| Included port | Version in public.6 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
-| Raid Dens | 0.14.4 · 26.3 dev.4 |
+| Raid Dens | 0.14.4 · 26.3 dev.5 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
 | Aventura addon | 0.7.0 dev.1, Macaw profile |
@@ -69,7 +69,7 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public5.mrpack
+python build.py             # creates dist/aventura-26.3-public6.mrpack
 ```
 
 On 5 December 2026, Prism Launcher 12.0.0 imported the published public.2 `.mrpack`
@@ -98,3 +98,7 @@ Cobblemon dev.2 fixes an owned Pokémon defense sensor crash observed while star
 A separate Mega Showdown development GameTest subsequently used the exact public.5 Cobblemon JAR (SHA-256 verified). It exercised Mega Evolution through the battle interface and network, a Showdown turn, victory and party reversion. The Mega Showdown source/runtime was tested in isolation rather than as the complete public.5 installed modpack.
 
 A further GameTest loaded the 12 other public.5 mod JARs (hash verified) alongside the exact public Cobblemon JAR and the Mega Showdown development project. Mega Evolution, victory and reversion passed. This still does not verify the installed `.mrpack` or the published Mega Showdown JAR in that scenario. An initial test with Jade 26.3.5, which is not part of the pack, exposed a Raid Dens/Jade startup incompatibility; Jade was removed before this successful test.
+
+## public.6 validation
+
+Public.6 updates Raid Dens to dev.5, fixing its startup incompatibility with Jade. Jade itself is not included. The exact Raid Dens dev.5 JAR and the other public.5 components were loaded with Jade in a Mega Showdown development GameTest, which passed Mega Evolution, victory and reversion. Separately, Raid Dens development tests passed server and client checks with and without Jade. These checks do not verify the public.6 `.mrpack` import, the installed Mega JAR, a complete raid or authenticated multiplayer.

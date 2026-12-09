@@ -4,12 +4,12 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-**Use a public.5 ou posterior.** A public.1 apresentava falha de sincronização
+**Use a public.6 ou posterior.** A public.1 apresentava falha de sincronização
 dos treinadores e referências a sons ambientes ausentes; a public.2 podia
 derrubar o cliente ao renderizar um treinador com ID inválido. A public.3 usava
 Raid Dens dev.3, que podia falhar ao iniciar uma raid pelo covil.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.5) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -27,11 +27,11 @@ variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI e Mod Menu estão marcados como exclusivos do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.5 |
+| Port | Versão incluída na public.6 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
-| Raid Dens | 0.14.4 · 26.3 dev.4 |
+| Raid Dens | 0.14.4 · 26.3 dev.5 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
 | Addon Aventura | 0.7.0 dev.1, variante Macaw |
@@ -60,7 +60,7 @@ para licenças, créditos e detalhes de cada projeto.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public5.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public6.mrpack`.
 
 ## Validação da public.5
 
@@ -69,3 +69,7 @@ O Cobblemon dev.2 corrige um crash do sensor de defesa de Pokémon do jogador ob
 Um GameTest separado do Mega Showdown usou posteriormente o JAR exato do Cobblemon da public.5, conferido por SHA-256. Ele passou pela Mega Evolução na interface e rede de batalha, turno no Showdown, vitória e reversão na equipe. O código e ambiente de desenvolvimento do Mega Showdown foram testados isoladamente, sem todos os mods do pacote public.5 instalado.
 
 Outro GameTest carregou os outros 12 JARs da public.5 (hashes verificados) junto do JAR público do Cobblemon e do projeto de desenvolvimento do Mega Showdown. Mega Evolução, vitória e reversão passaram. O cenário ainda não valida o `.mrpack` instalado nem o JAR publicado do Mega Showdown. Uma tentativa inicial com Jade 26.3.5, que não integra o pacote, revelou incompatibilidade de inicialização entre Jade e Raid Dens; Jade foi removido antes do teste que passou.
+
+## Validação da public.6
+
+A public.6 atualiza o Raid Dens para dev.5, corrigindo a incompatibilidade de inicialização com Jade. O Jade não está incluído. O JAR exato do Raid Dens dev.5 e os demais componentes da public.5 foram carregados com Jade num GameTest de desenvolvimento do Mega Showdown, que passou em Mega Evolução, vitória e reversão. Separadamente, os testes de desenvolvimento do Raid Dens passaram em servidor e cliente com e sem Jade. Essas verificações não validam a importação do `.mrpack` public.6, o JAR instalado do Mega, uma raid completa ou multiplayer autenticado.
