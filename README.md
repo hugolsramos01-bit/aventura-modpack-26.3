@@ -102,3 +102,5 @@ A further GameTest loaded the 12 other public.5 mod JARs (hash verified) alongsi
 ## public.6 validation
 
 Public.6 updates Raid Dens to dev.5, fixing its startup incompatibility with Jade. Jade itself is not included. The exact Raid Dens dev.5 JAR and the other public.5 components were loaded with Jade in a Mega Showdown development GameTest, which passed Mega Evolution, victory and reversion. Separately, Raid Dens development tests passed server and client checks with and without Jade. These checks do not verify the public.6 `.mrpack` import, the installed Mega JAR, a complete raid or authenticated multiplayer.
+
+The published public.6 asset was downloaded again from GitHub and its archive, version ID, 19 unique mod paths and SHA-256 were checked. This is an archive check, not a launcher import.
