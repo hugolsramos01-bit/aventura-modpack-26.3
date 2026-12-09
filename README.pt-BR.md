@@ -59,12 +59,12 @@ nesse pacote e multiplayer autenticado ainda precisam ser testados. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 para licenças, créditos e detalhes de cada projeto.
 
-## Roteiro curto de teste da public.7
+## Roteiro curto de teste da public.8
 
 Use uma instância separada e crie um mundo de teste com comandos habilitados.
 Anote o resultado de cada etapa e guarde `logs/latest.log` se houver erro.
 
-1. **Instalação e inicial:** importe a public.7 no Prism, abra o jogo, crie o
+1. **Instalação e inicial:** importe a public.8 no Prism, abra o jogo, crie o
    mundo e escolha um Pokémon inicial. Confira se ele aparece na equipe e pode
    ser colocado para fora e recolhido.
 2. **Treinador:** encontre um treinador, comece uma batalha, use golpes até
