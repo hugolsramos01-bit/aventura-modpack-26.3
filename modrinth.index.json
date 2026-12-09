@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0-dev.public7",
+  "versionId": "0.7.0-dev.public8",
   "name": "Aventura · Cobblemon 26.3 (Experimental)",
   "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
   "files": [
@@ -51,19 +51,19 @@
       "fileSize": 622542
     },
     {
-      "path": "mods/asymmetricbattles-fabric-1.5.1+1.8.4+26.3-dev.jar",
+      "path": "mods/asymmetricbattles-fabric-1.5.1+1.8.4+26.3-dev.2.jar",
       "hashes": {
-        "sha1": "b62394c429d270df4857fedceec047ba13095551",
-        "sha512": "58d9a27e6f98b8146a14f34e19d4598d372f09d5806fb54d5cd38c51303183379a2567b515b0bc3e1f884f2f4f57dad1af29d68f5505cc9ba5241e207b7216c9"
+        "sha1": "cc4bad2a8ff1771270ae4afc3ae45cb84e8ad4d4",
+        "sha512": "91c432e97419cd32a5ba109a9c9f5c525a68920ba914d5ae09f912774bed1eaf009f7b772cadbd941c9e63fe12c0b6979b6c760248d253796332a02bd10ef982"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/download/asymmetric-1.5.1-26.3-dev.1/asymmetricbattles-fabric-1.5.1%2B1.8.4%2B26.3-dev.jar"
+        "https://github.com/hugolsramos01-bit/asymmetric-battles-26.3-port/releases/download/asymmetric-1.5.1-26.3-dev.2/asymmetricbattles-fabric-1.5.1%2B1.8.4%2B26.3-dev.2.jar"
       ],
-      "fileSize": 1349763
+      "fileSize": 1348793
     },
     {
       "path": "mods/aventura-pilot-0.7.0-dev-macaw.jar",

@@ -4,12 +4,13 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-**Use a public.7 ou posterior.** A public.1 apresentava falha de sincronização
+**Use a public.8 ou posterior.** A public.7 pode travar ao escolher um golpe na raid.
+A public.1 apresentava falha de sincronização
 dos treinadores e referências a sons ambientes ausentes; a public.2 podia
 derrubar o cliente ao renderizar um treinador com ID inválido. A public.3 usava
 Raid Dens dev.3, que podia falhar ao iniciar uma raid pelo covil.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -27,10 +28,10 @@ variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI é necessário no cliente e no servidor; Mod Menu é exclusivo do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.7 |
+| Port | Versão incluída na public.8 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
-| Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
+| Asymmetric Battles API | 1.5.1 · 26.3 dev.2 |
 | Raid Dens | 0.14.4 · 26.3 dev.5 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
@@ -88,7 +89,7 @@ abaixo. O Jade não faz parte deste pacote.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public7.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public8.mrpack`.
 
 ## Validação da public.5
 
@@ -117,3 +118,7 @@ Em 9 de dezembro de 2026, o Prism Launcher 12.0.0 importou o `.mrpack` public.7;
 Depois, um GameTest separado de cliente Fabric carregou os 19 JARs da public.7 (o artefato Fabric API do Maven foi comparado ao JAR importado). Num mundo integrado de teste, a Mega Evolução foi selecionada na interface e o teste verificou turno no Showdown, vitória e reversão. Outro cenário cliente-servidor de teste abriu uma toca de Zubat e iniciou uma batalha de raid enviando o pacote de desafio; as interações com e sem chave também passaram. Uma primeira execução registrou exceções na inicialização de treinadores no servidor de teste; após antecipar a inicialização da ponte exclusiva do teste, os cenários passaram e 1.559 treinadores foram registrados. Outra execução chamou o processamento de soltura da tecla de enviar Pokémon mirando no boss e abriu a batalha. Isso simula a rotina de soltura, não uma pressão física da tecla, e não testa vitória ou recompensas da raid. Multiplayer autenticado e raid completa continuam pendentes.
 
 Um teste ampliado da raid no mesmo processo não chegou ao primeiro golpe: a batalha foi encerrada como fuga. O diagnóstico mostrou o combate do servidor encontrando o boss como entidade do mundo do cliente, resultado compatível com estado compartilhado entre cliente e servidor no mesmo processo de teste. Isso não estabelece o comportamento em um servidor dedicado separado; ainda falta testar a raid com processos separados.
+
+## Correção de alvo da raid na public.8
+
+A public.8 atualiza Asymmetric Battles para dev.2. Num teste offline em processos separados, usando os mods da public.7 com esse candidato no cliente e no servidor, um auxiliar de teste abriu uma toca de Zubat, escolheu um golpe pela interface, venceu e selecionou a recompensa em item. Uma bolsa de raid estava no inventário salvo. A public.8 ainda precisa ser importada em launcher e testada em multiplayer autenticado.

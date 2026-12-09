@@ -13,14 +13,15 @@
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
 >
-> **Use public.7 or newer.** The earlier public.1 candidate had trainer-data
+> **Use public.8 or newer.** Public.7 can crash when choosing a raid move.
+> The earlier public.1 candidate had trainer-data
 > synchronization and missing ambient sound reference issues; public.2 could
 > crash when rendering an NPC with a malformed trainer ID. Public.3 used Raid
 > Dens dev.3, whose crystal interaction could fail to start a raid.
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
 raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -47,10 +48,10 @@ the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
 
-| Included port | Version in public.7 |
+| Included port | Version in public.8 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
-| Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
+| Asymmetric Battles API | 1.5.1 · 26.3 dev.2 |
 | Raid Dens | 0.14.4 · 26.3 dev.5 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
 | Mega Showdown | 1.3.1 · 26.3 dev.2 |
@@ -69,7 +70,7 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public7.mrpack
+python build.py             # creates dist/aventura-26.3-public8.mrpack
 ```
 
 On 5 December 2026, Prism Launcher 12.0.0 imported the published public.2 `.mrpack`
@@ -118,3 +119,7 @@ On 9 December 2026, Prism Launcher 12.0.0 imported the public.7 `.mrpack`; all 1
 A separate Fabric client GameTest then loaded the 19 public.7 JARs (the Fabric API Maven artifact was checked against the imported JAR). In an integrated test world, Mega Evolution was selected in the battle GUI and the test checked a Showdown turn, victory and reversion. A separate client-to-test-server scenario opened a Zubat den and started a raid battle by sending its challenge packet; key-required and key-free crystal interactions also passed. An initial run logged trainer initialization exceptions in its in-process test server; after the test-only server bridge was initialized earlier, all cases passed and 1,559 trainers registered. Another run invoked the party-send keybind release handler against the boss and opened the battle. This simulates the release handler rather than a physical keypress, and does not test raid victory or rewards. Authenticated multiplayer and full raid completion remain pending.
 
 An extended in-process raid test did not reach its first move: it reported the battle fled. Diagnostics showed the server battle resolving the boss to a client-world entity, consistent with state shared between the test's client and server in one process. This does not establish the behavior of a separate dedicated server; a separate-process raid test is still needed.
+
+## public.8 raid target fix
+
+Public.8 updates Asymmetric Battles to dev.2. In a separate-process offline test using the public.7 mods with this candidate on client and server, a test-only helper opened a Zubat den, chose a move in the GUI, won and selected the item reward. A raid pouch was present in saved player inventory. Public.8 itself still needs launcher import and authenticated multiplayer testing.
