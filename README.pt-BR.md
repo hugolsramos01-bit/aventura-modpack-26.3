@@ -4,12 +4,12 @@ Modpack comunitário **experimental** para Minecraft Java 26.3, Fabric e Java
 25. Ele reúne ports não oficiais e não é endossado pelos projetos originais.
 Faça backup dos mundos e use uma instância separada para testar.
 
-**Use a public.6 ou posterior.** A public.1 apresentava falha de sincronização
+**Use a public.7 ou posterior.** A public.1 apresentava falha de sincronização
 dos treinadores e referências a sons ambientes ausentes; a public.2 podia
 derrubar o cliente ao renderizar um treinador com ID inválido. A public.3 usava
 Raid Dens dev.3, que podia falhar ao iniciar uma raid pelo covil.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -24,10 +24,10 @@ arquivos do jogo; são necessários internet e uma conta Microsoft para jogar.
 
 Use exatamente os mesmos builds no cliente e no servidor. O perfil contém a
 variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
-suas dependências. JEI e Mod Menu estão marcados como exclusivos do cliente.
+suas dependências. JEI é necessário no cliente e no servidor; Mod Menu é exclusivo do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.6 |
+| Port | Versão incluída na public.7 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
@@ -58,12 +58,12 @@ nesse pacote e multiplayer autenticado ainda precisam ser testados. Veja o
 [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 para licenças, créditos e detalhes de cada projeto.
 
-## Roteiro curto de teste da public.6
+## Roteiro curto de teste da public.7
 
 Use uma instância separada e crie um mundo de teste com comandos habilitados.
 Anote o resultado de cada etapa e guarde `logs/latest.log` se houver erro.
 
-1. **Instalação e inicial:** importe a public.6 no Prism, abra o jogo, crie o
+1. **Instalação e inicial:** importe a public.7 no Prism, abra o jogo, crie o
    mundo e escolha um Pokémon inicial. Confira se ele aparece na equipe e pode
    ser colocado para fora e recolhido.
 2. **Treinador:** encontre um treinador, comece uma batalha, use golpes até
@@ -88,7 +88,7 @@ abaixo. O Jade não faz parte deste pacote.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public6.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public7.mrpack`.
 
 ## Validação da public.5
 
@@ -107,3 +107,7 @@ O arquivo public.6 publicado foi baixado novamente do GitHub; arquivo, versão, 
 Um servidor dedicado offline descartável iniciou e encerrou normalmente com os 17 JARs de servidor exatos da public.6, todos conferidos pelo SHA-512 do manifesto. Nenhum cliente conectou nesse teste de inicialização.
 
 Em 9 de dezembro de 2026, o Prism Launcher 12.0.0 importou o `.mrpack` public.6 publicado em uma instância separada. Os 19 JARs baixados conferiram em tamanho, SHA-1 e SHA-512 com o manifesto. A importação, por si só, não valida a jogabilidade.
+
+## Correção de conexão na public.7
+
+A public.6 marcava JEI incorretamente como exclusivo do cliente. Com um servidor exato de 17 mods da public.6, o cliente importado no Prism desconectou durante a sincronização de receitas quando o JEI acessou uma tag vanilla não vinculada. Ao adicionar o mesmo JAR do JEI ao servidor local descartável, o cliente permaneceu conectado e recebeu 1.559 treinadores. A public.7 marca JEI como necessário nos dois lados. Seus 18 JARs de servidor correspondem ao conjunto testado; o `.mrpack` public.7 ainda não foi importado e multiplayer autenticado, raids completas e jogabilidade ainda não foram validados.

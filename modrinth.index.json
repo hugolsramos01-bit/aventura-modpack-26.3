@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0-dev.public6",
+  "versionId": "0.7.0-dev.public7",
   "name": "Aventura · Cobblemon 26.3 (Experimental)",
   "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
   "files": [
@@ -163,7 +163,7 @@
       },
       "env": {
         "client": "required",
-        "server": "unsupported"
+        "server": "required"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/u6dRKJwZ/versions/QfoQJyPO/jei-26.3-fabric-31.9.0.58.jar"

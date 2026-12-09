@@ -13,14 +13,14 @@
 > and use a separate instance. A dedicated-server startup does not prove that
 > every client feature, battle or multiplayer scenario works.
 >
-> **Use public.6 or newer.** The earlier public.1 candidate had trainer-data
+> **Use public.7 or newer.** The earlier public.1 candidate had trainer-data
 > synchronization and missing ambient sound reference issues; public.2 could
 > crash when rendering an NPC with a malformed trainer ID. Public.3 used Raid
 > Dens dev.3, whose crystal interaction could fail to start a raid.
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.6) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.7) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
 raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -35,7 +35,7 @@ whether to continue. The launcher downloads the mods and Minecraft files, so an
 internet connection and a Microsoft account for normal play are needed.
 
 On a dedicated server, install the server-supported mods from the same lock;
-JEI and Mod Menu are marked client-only in this manifest. All players and the
+JEI is required on client and server; Mod Menu is marked client-only. All players and the
 server must use matching builds. Back up existing worlds before upgrading.
 
 ## What is included
@@ -47,7 +47,7 @@ the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
 
-| Included port | Version in public.6 |
+| Included port | Version in public.7 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.1 |
@@ -69,7 +69,7 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public6.mrpack
+python build.py             # creates dist/aventura-26.3-public7.mrpack
 ```
 
 On 5 December 2026, Prism Launcher 12.0.0 imported the published public.2 `.mrpack`
@@ -108,3 +108,7 @@ The published public.6 asset was downloaded again from GitHub and its archive, v
 A disposable offline dedicated server subsequently started and stopped cleanly with exactly the 17 server-supported public.6 JARs, all verified against the manifest SHA-512. No client connected during this startup test.
 
 On 9 December 2026, Prism Launcher 12.0.0 imported the published public.6 `.mrpack` into a separate instance. All 19 downloaded JARs matched the manifest sizes, SHA-1 and SHA-512. Import verification does not by itself validate gameplay.
+
+## public.7 connection fix
+
+Public.6 incorrectly marked JEI client-only. With an exact 17-mod public.6 server, the Prism-imported client disconnected during recipe synchronization when JEI accessed an unbound vanilla item tag. Adding the same JEI JAR to the disposable loopback server allowed that client to stay connected and receive 1,559 trainer records. Public.7 marks JEI required on both sides. Its 18 server-supported JARs match the tested server set; the public.7 `.mrpack` has not yet been imported and authenticated multiplayer, complete raids and gameplay remain unverified.
