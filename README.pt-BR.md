@@ -87,8 +87,15 @@ arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public8.mrpac
 
 ## Montagem local para CurseForge e servidor
 
-Com Python 3, execute `python build_local_distributions.py`. O programa baixa os
-JARs fixados pelas fontes originais, verifica tamanho, SHA-1 e SHA-512 e cria em
+No Windows, baixe o [código deste repositório em ZIP](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/archive/refs/heads/main.zip),
+extraia-o, instale Python 3 se necessário e abra `Montar-CurseForge-e-servidor.bat`.
+Quando terminar, importe o ZIP `aventura-public8-local-CurseForge.zip` pelo
+CurseForge em **Minecraft → Criar perfil personalizado → Importar**. Para o
+servidor, use o outro ZIP gerado. Os arquivos ficam em `dist/local-assembled`.
+
+Em qualquer sistema com Python 3, também é possível executar
+`python build_local_distributions.py`. O programa baixa os
+JARs fixados pelas fontes fixadas, verifica tamanho, SHA-1 e SHA-512 e cria em
 `dist/local-assembled` um ZIP importável no CurseForge e um ZIP para servidor.
 Ele não altera instâncias nem mundos e não sobrescreve pacotes existentes. Para
 gerar outra vez, escolha outra pasta com `--output CAMINHO`.
@@ -99,8 +106,17 @@ Use os mesmos builds no cliente e no servidor. Os ZIPs gerados contêm arquivos
 de terceiros: revise as licenças de todos os componentes antes de redistribuí-los.
 Eles são montados localmente e não incluem as vocalizações privadas.
 
+O formato do ZIP foi conferido, mas a importação desta montagem específica no
+aplicativo CurseForge ainda precisa de validação. A instalação da versão
+`.mrpack` no Prism foi verificada. O arquivo distribuído diretamente precisa ser
+atualizado manualmente; ele não se atualiza sozinho pelo GitHub.
+
 A ferramenta opcional [de teste de raid](tools/raid-smoke/README.md) é destinada
 a um mundo descartável e não executa periodicamente.
+
+O [estado da distribuição](docs/distribution-status.md) detalha os meios de
+instalação testados, as verificações multiplayer pendentes e o que falta para
+uma possível publicação nas plataformas.
 
 O servidor public.8 montado localmente também iniciou em um mundo novo de teste offline, limitado ao endereço local, e registrou 1.559 treinadores. Isso valida a inicialização, não o multiplayer autenticado.
 

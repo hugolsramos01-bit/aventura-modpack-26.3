@@ -87,8 +87,14 @@ See the [Portuguese test checklist](README.pt-BR.md#roteiro-curto-de-teste-da-pu
 
 ## Local CurseForge and server assembly
 
-Run `python build_local_distributions.py` with Python 3. It downloads the pinned
-JARs from their original sources, verifies size, SHA-1 and SHA-512, and builds a
+On Windows, download the [repository ZIP](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/archive/refs/heads/main.zip),
+extract it, install Python 3 if necessary, and run
+`Montar-CurseForge-e-servidor.bat`. The generated client and server ZIPs are in
+`dist/local-assembled`. In CurseForge, import the client ZIP under Minecraft →
+Create Custom Profile → Import; extract the other ZIP for a server.
+
+On any supported system, run `python build_local_distributions.py` with Python 3. It downloads the pinned
+JARs from their pinned sources, verifies size, SHA-1 and SHA-512, and builds a
 CurseForge-importable ZIP and a server ZIP under `dist/local-assembled`. Existing
 instances and worlds are not modified; existing packages are never overwritten.
 Use `--output PATH` to select another output directory.
@@ -99,8 +105,17 @@ server builds. Generated ZIPs contain third-party files: review every component'
 redistribution terms before sharing. They are assembled locally and do not
 contain the private voices.
 
+This particular generated ZIP has been checked structurally, but importing it
+in the CurseForge app has not yet been verified. The `.mrpack` import was tested
+in Prism. Directly downloaded pack files do not automatically update from
+GitHub; install a newer release manually after backing up your world.
+
 The optional [raid smoke-test tool](tools/raid-smoke/README.md) is meant for a
 disposable world and does not run on a schedule.
+
+See [distribution status](docs/distribution-status.md) for tested installation
+routes, outstanding multiplayer checks and the requirements for a future
+platform listing.
 
 The locally assembled public.8 server was also started in a fresh, loopback-only offline test world and registered 1,559 trainers. This checks startup, not authenticated multiplayer.
 
