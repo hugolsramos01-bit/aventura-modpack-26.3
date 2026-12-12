@@ -29,3 +29,7 @@ permissions per pinned file; then decide whether a platform submission adds
 enough value to justify its maintenance. Until then, advertise the GitHub
 prerelease and the existing `.mrpack` as experimental, with backups and explicit
 version pins.
+
+The [artifact source inventory](artifact-provenance.md) lists the host and
+declared Fabric license metadata for each of the 19 pinned JARs. It highlights
+where individual project and asset terms still need review before redistribution.
