@@ -17,6 +17,11 @@ must not be republished without checking each component's redistribution terms.
 The private r31 package is separate and must not be published. It contains
 privately supplied voices.
 
+On 12 December, all 19 pinned download URLs responded to an HTTP HEAD request,
+and the 19 JARs in the locally assembled public client passed the private-voice
+resource and mapping guard. URL availability can change; this is not a fresh
+download or a substitute for verifying the hashes when installing.
+
 Modrinth notes that [directly shared files require manual updates](https://support.modrinth.com/en/articles/8797522-sharing-modpacks).
 For a listing, its [current external-content rules](https://modrinth.com/news/article/modpack-permissions/)
 need review. CurseForge's [submission guide](https://support.curseforge.com/support/solutions/articles/9000198500-exporting-a-modpack-for-curseforge-project-submission)
