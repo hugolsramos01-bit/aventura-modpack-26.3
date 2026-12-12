@@ -77,10 +77,10 @@ python build.py             # creates dist/aventura-26.3-public8.mrpack
 
 | Check | Result and limit |
 | --- | --- |
-| Downloads | All 19 public.8 downloads matched the pinned hashes. Importing the public.8 archive in Prism remains pending. |
+| Downloads | Prism imported public.8 and all 19 installed JARs matched the pinned hashes. The imported client connected to an offline dedicated server and received 1,559 trainer records. |
 | Starter and trainer | The Prism-imported public.7 client connected to an offline dedicated server, chose a starter and won a trainer battle with a test Pokémon. |
 | Mega Evolution | A client GameTest with the public.7 JARs selected Mega in the battle GUI and checked a turn, victory and reversion. |
 | Raid | Separate offline client/server processes using public.7 and the public.8 Asymmetric fix defeated Zubat and obtained a raid pouch, with a test-only client helper. |
-| Pending | Launcher import of public.8, physical keypress, capture reward, authenticated multiplayer and two-player raids. |
+| Pending | Physical keypress, capture reward, authenticated multiplayer and two-player raids. |
 
 See the [Portuguese test checklist](README.pt-BR.md#roteiro-curto-de-teste-da-public8), the [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) and the [archived validation history](docs/validation-history.md) for details and earlier tests. Report reproducible issues with exact versions, steps and logs after removing private information.
