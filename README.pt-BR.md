@@ -84,3 +84,22 @@ abaixo. O Jade não faz parte deste pacote.
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
 arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public8.mrpack`.
+
+## Montagem local para CurseForge e servidor
+
+Com Python 3, execute `python build_local_distributions.py`. O programa baixa os
+JARs fixados pelas fontes originais, verifica tamanho, SHA-1 e SHA-512 e cria em
+`dist/local-assembled` um ZIP importável no CurseForge e um ZIP para servidor.
+Ele não altera instâncias nem mundos e não sobrescreve pacotes existentes. Para
+gerar outra vez, escolha outra pasta com `--output CAMINHO`.
+
+No servidor extraído, leia a EULA do Minecraft e, se concordar, altere
+`eula.txt` para `eula=true`; então execute `iniciar-servidor.bat` com Java 25.
+Use os mesmos builds no cliente e no servidor. Os ZIPs gerados contêm arquivos
+de terceiros: revise as licenças de todos os componentes antes de redistribuí-los.
+Eles são montados localmente e não incluem as vocalizações privadas.
+
+A ferramenta opcional [de teste de raid](tools/raid-smoke/README.md) é destinada
+a um mundo descartável e não executa periodicamente.
+
+O servidor public.8 montado localmente também iniciou em um mundo novo de teste offline, limitado ao endereço local, e registrou 1.559 treinadores. Isso valida a inicialização, não o multiplayer autenticado.

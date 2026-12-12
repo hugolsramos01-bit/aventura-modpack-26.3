@@ -84,3 +84,22 @@ python build.py             # creates dist/aventura-26.3-public8.mrpack
 | Pending | Physical keypress, capture reward, authenticated multiplayer and two-player raids. |
 
 See the [Portuguese test checklist](README.pt-BR.md#roteiro-curto-de-teste-da-public8), the [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) and the [archived validation history](docs/validation-history.md) for details and earlier tests. Report reproducible issues with exact versions, steps and logs after removing private information.
+
+## Local CurseForge and server assembly
+
+Run `python build_local_distributions.py` with Python 3. It downloads the pinned
+JARs from their original sources, verifies size, SHA-1 and SHA-512, and builds a
+CurseForge-importable ZIP and a server ZIP under `dist/local-assembled`. Existing
+instances and worlds are not modified; existing packages are never overwritten.
+Use `--output PATH` to select another output directory.
+
+For the extracted server, read the Minecraft EULA and set `eula=true` only if
+you agree; start `iniciar-servidor.bat` with Java 25. Use matching client and
+server builds. Generated ZIPs contain third-party files: review every component's
+redistribution terms before sharing. They are assembled locally and do not
+contain the private voices.
+
+The optional [raid smoke-test tool](tools/raid-smoke/README.md) is meant for a
+disposable world and does not run on a schedule.
+
+The locally assembled public.8 server was also started in a fresh, loopback-only offline test world and registered 1,559 trainers. This checks startup, not authenticated multiplayer.
