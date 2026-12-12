@@ -103,3 +103,5 @@ The optional [raid smoke-test tool](tools/raid-smoke/README.md) is meant for a
 disposable world and does not run on a schedule.
 
 The locally assembled public.8 server was also started in a fresh, loopback-only offline test world and registered 1,559 trainers. This checks startup, not authenticated multiplayer.
+
+A separate offline raid run with the exact locally assembled public.8 client and server JARs defeated Zubat and saved a raid pouch, using the opt-in test helper. Capture rewards and multiplayer remain untested.

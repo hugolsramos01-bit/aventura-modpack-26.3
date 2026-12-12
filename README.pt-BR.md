@@ -103,3 +103,5 @@ A ferramenta opcional [de teste de raid](tools/raid-smoke/README.md) é destinad
 a um mundo descartável e não executa periodicamente.
 
 O servidor public.8 montado localmente também iniciou em um mundo novo de teste offline, limitado ao endereço local, e registrou 1.559 treinadores. Isso valida a inicialização, não o multiplayer autenticado.
+
+Uma raid offline com os JARs exatos dos ZIPs public.8 montados localmente derrotou Zubat e gravou uma bolsa de raid, com auxílio da ferramenta opcional de teste. Captura como recompensa e multiplayer continuam pendentes.
