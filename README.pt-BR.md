@@ -48,7 +48,7 @@ em `modrinth.index.json`.
 | Downloads | O Prism importou a public.8 e os 19 JARs instalados conferiram nos hashes. O cliente importado conectou a servidor dedicado offline e recebeu 1.559 treinadores. |
 | Inicial e treinador | O cliente public.8 importado no Prism conectou a servidor dedicado offline e venceu uma treinadora com Pokémon de teste no nível 100. A escolha de inicial foi verificada no cliente public.7 importado. |
 | Mega Evolução | Um GameTest de cliente com os JARs instalados da public.8 selecionou Mega na interface e verificou turno, vitória e reversão. |
-| Raid | Cliente e servidor offline separados, usando a public.7 e a correção de Asymmetric da public.8, derrotaram Zubat e obtiveram uma bolsa de raid com auxílio de teste no cliente. |
+| Raid | Cliente e servidor offline separados, usando os JARs exatos da public.8 montada localmente, derrotaram Zubat e obtiveram uma bolsa de raid com auxílio de teste no cliente. |
 | Pendente | Testar pressão física da tecla, captura como recompensa, multiplayer autenticado e raid com dois jogadores. |
 
 O [histórico de validação](docs/validation-history.pt-BR.md) preserva os resultados anteriores e seus limites. O [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) reúne as licenças, créditos e links dos projetos.
