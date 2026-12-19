@@ -21,7 +21,7 @@
 
 ## Install
 
-Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8) and import
+Download the [experimental `.mrpack` pre-release](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.9) and import
 it in a launcher that supports the Modrinth modpack format. The launcher must
 be able to fetch the pinned downloads from Modrinth's CDN and GitHub (including
 raw.githubusercontent.com). Use **Minecraft Java 26.3**, **Fabric Loader 0.19.5** and **Java
@@ -48,13 +48,13 @@ the JARs. The original projects have different licenses and remain credited in
 their respective repositories. The [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem)
 links the sources, releases and known limitations.
 
-| Included port | Version in public.8 |
+| Included port | Version in public.9 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.2 |
 | Raid Dens | 0.14.4 · 26.3 dev.5 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
-| Mega Showdown | 1.3.1 · 26.3 dev.2 |
+| Mega Showdown | 1.3.1 · 26.3 dev.4 resource candidate |
 | Aventura addon | 0.7.0 dev.1, Macaw profile |
 
 These are the versions pinned by this pack, not a promise that arbitrary newer
@@ -70,8 +70,10 @@ Python 3 is sufficient; no third-party Python packages are required.
 
 ```sh
 python verify_downloads.py  # downloads each pinned file and checks its hashes
-python build.py             # creates dist/aventura-26.3-public8.mrpack
+python build.py             # creates dist/aventura-26.3-public9.mrpack
 ```
+
+Public.9 updates Mega Showdown to remove redundant sound registrations and correct the Wishing Weald crystal palette. The exact locally assembled public.9 client and server completed an offline raid and saved a raid pouch; the earlier public.8 checks below remain historical.
 
 ## Current validation
 
@@ -81,9 +83,10 @@ python build.py             # creates dist/aventura-26.3-public8.mrpack
 | Starter and trainer | The Prism-imported public.8 client connected to an offline dedicated server and won a trainer battle with a level-100 test Pokémon. Starter selection was checked in the imported public.7 client. |
 | Mega Evolution | A client GameTest with the installed public.8 JARs selected Mega in the battle GUI and checked a turn, victory and reversion. |
 | Raid | Separate offline client/server processes using the exact locally assembled public.8 JARs defeated Zubat and obtained a raid pouch, with a test-only client helper. |
-| Pending | Physical keypress, capture reward, authenticated multiplayer and two-player raids. |
+| public.9 raid | Exact locally assembled public.9 client and server defeated Zubat and saved a raid pouch with an opt-in test helper. |
+| Pending | CurseForge app import, physical keypress, capture reward, authenticated multiplayer and two-player raids. |
 
-See the [Portuguese test checklist](README.pt-BR.md#roteiro-curto-de-teste-da-public8), the [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) and the [archived validation history](docs/validation-history.md) for details and earlier tests. Report reproducible issues with exact versions, steps and logs after removing private information.
+See the [Portuguese test checklist](README.pt-BR.md#roteiro-curto-de-teste-da-public9), the [community port index](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) and the [archived validation history](docs/validation-history.md) for details and earlier tests. Report reproducible issues with exact versions, steps and logs after removing private information.
 
 ## Local CurseForge and server assembly
 

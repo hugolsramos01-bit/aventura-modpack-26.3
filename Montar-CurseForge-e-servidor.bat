@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-echo Aventura public.8 - montagem local do cliente e servidor
+echo Aventura public.9 - montagem local do cliente e servidor
 echo.
 echo Os arquivos serao baixados das fontes indicadas e conferidos por hash.
 echo Este processo nao modifica instancias nem mundos existentes.

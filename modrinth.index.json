@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0-dev.public8",
+  "versionId": "0.7.0-dev.public9",
   "name": "Aventura · Cobblemon 26.3 (Experimental)",
   "summary": "Community Fabric 26.3 adventure candidate. Back up worlds.",
   "files": [
@@ -186,19 +186,19 @@
       "fileSize": 2351343
     },
     {
-      "path": "mods/mega_showdown-fabric-1.3.1+1.8.2+26.3-dev.2.jar",
+      "path": "mods/mega_showdown-fabric-1.3.1+1.8.2+26.3-dev.4-resource-candidate.jar",
       "hashes": {
-        "sha1": "7ec7c904a5e3214bda113481c5ed90b98df2f5c9",
-        "sha512": "0b169c83e325867b6551badb0f0aa530ef0e2921d1a1e09953ab3ac810861b919996a6bbba58ae06562e9df8feda7912f45cb4e5d1e158f47124329bf71297fe"
+        "sha1": "a1e6edb16c6f3cdd38986ece23c155eb7306966c",
+        "sha512": "fc048c41d7e60c8d65159335b4615d95c80f8a872c2cc652633f4a65c25adc11fd4940a849ab9e38caf4f8aae17de770167bf47008f8cbfe163060285770e407"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/download/mega-1.3.1-26.3-dev.2/mega_showdown-fabric-1.3.1%2B1.8.2%2B26.3-dev.2.jar"
+        "https://github.com/hugolsramos01-bit/mega-showdown-26.3-fabric-port/releases/download/mega-1.3.1-26.3-dev.4-resource-candidate/mega_showdown-fabric-1.3.1%2B1.8.2%2B26.3-dev.4-resource-candidate.jar"
       ],
-      "fileSize": 20854171
+      "fileSize": 20831920
     },
     {
       "path": "mods/midnightlib-1.9.3+26.3-fabric.jar",

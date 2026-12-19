@@ -72,15 +72,15 @@ def assemble(index: dict, files: dict[str, Path], launcher: Path, output: Path) 
         if name in seen or name not in files or not validate_file(files[name], record): raise ValueError(f'Unverified or duplicate mod: {name}')
         seen.add(name)
     output.mkdir(parents=True, exist_ok=True)
-    client = output / 'aventura-public8-local-CurseForge.zip'
-    server = output / 'aventura-public8-local-server.zip'
+    client = output / 'aventura-public9-local-CurseForge.zip'
+    server = output / 'aventura-public9-local-server.zip'
     if client.exists() or server.exists(): raise FileExistsError('Choose an empty output directory; existing packages are never overwritten')
     manifest = {'minecraft': {'version': deps['minecraft'], 'modLoaders':[{'id':'fabric-'+deps['fabric-loader'],'primary':True}]},
-                'manifestType':'minecraftModpack','manifestVersion':1,'name':'Aventura public.8 local','version':'0.7.0-public.8','author':'Community port contributors','files':[],'overrides':'overrides'}
+                'manifestType':'minecraftModpack','manifestVersion':1,'name':'Aventura public.9 local','version':'0.7.0-public.9','author':'Community port contributors','files':[],'overrides':'overrides'}
     config = ROOT / 'overrides/config/cobblemonraiddens/common.json5'
     readme = ('LOCAL ASSEMBLY - EXPERIMENTAL\nJava 25 required. Read https://aka.ms/MinecraftEULA and set eula=true only if you agree.\n'
               'Run iniciar-servidor.bat. This bundle has no world or user data. Online-mode is enabled.\n'
-              'Use the exact matching public.8 client. JEI runs on both sides; Mod Menu is client-only.\n'
+              'Use the exact matching public.9 client. JEI runs on both sides; Mod Menu is client-only.\n'
               'Do not redistribute the generated ZIP without reviewing all component licenses.\n')
     with ZipFile(client,'x',compression=ZIP_DEFLATED,compresslevel=6) as c, ZipFile(server,'x',compression=ZIP_DEFLATED,compresslevel=6) as s:
         c.writestr('manifest.json',json.dumps(manifest,indent=2)+'\n')

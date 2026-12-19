@@ -22,8 +22,8 @@ for entry in index["files"]:
 
 out_dir = ROOT / "dist"
 out_dir.mkdir(exist_ok=True)
-output = out_dir / "aventura-26.3-public8.mrpack"
-with ZipFile(output, "w", compression=ZIP_DEFLATED, compresslevel=9) as archive:
+output = out_dir / "aventura-26.3-public9.mrpack"
+with ZipFile(output, "x", compression=ZIP_DEFLATED, compresslevel=9) as archive:
     inputs = [("modrinth.index.json", index_path)]
     inputs += [(p.relative_to(ROOT).as_posix(), p) for p in (ROOT / "overrides").rglob("*") if p.is_file()]
     for name, source in sorted(inputs):

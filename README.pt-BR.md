@@ -10,7 +10,7 @@ dos treinadores e referências a sons ambientes ausentes; a public.2 podia
 derrubar o cliente ao renderizar um treinador com ID inválido. A public.3 usava
 Raid Dens dev.3, que podia falhar ao iniciar uma raid pelo covil.
 
-Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.8) e importe-o em um
+Baixe o [arquivo `.mrpack` experimental](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/releases/tag/aventura-0.7.0-26.3-public.9) e importe-o em um
 launcher compatível com o formato Modrinth. Ele baixa os 19 mods fixados do
 CDN do Modrinth e GitHub (incluindo raw.githubusercontent.com); os JARs não estão dentro do
 arquivo. O formato `.mrpack` não é o ZIP de importação do CurseForge, portanto
@@ -28,18 +28,20 @@ variante Macaw do Aventura e inclui Mega Showdown, Raid Dens, treinadores e
 suas dependências. JEI é necessário no cliente e no servidor; Mod Menu é exclusivo do cliente.
 Os sons privados fornecidos pelo usuário não estão incluídos.
 
-| Port | Versão incluída na public.8 |
+| Port | Versão incluída na public.9 |
 | --- | --- |
 | Cobblemon | 1.8.4 · 26.3 dev.2 |
 | Asymmetric Battles API | 1.5.1 · 26.3 dev.2 |
 | Raid Dens | 0.14.4 · 26.3 dev.5 |
 | RCT API / RCT Mod | 0.16.2 public.1 / 0.19.2 public.3 |
-| Mega Showdown | 1.3.1 · 26.3 dev.2 |
+| Mega Showdown | 1.3.1 · 26.3 dev.4 candidata de recursos |
 | Addon Aventura | 0.7.0 dev.1, variante Macaw |
 
 Essas são as versões fixadas pelo pacote; versões mais novas não devem ser
 consideradas compatíveis automaticamente. A lista completa e os hashes estão
 em `modrinth.index.json`.
+
+A public.9 atualiza o Mega Showdown para corrigir sons duplicados e o estado de um cristal na estrutura Wishing Weald. O cliente e servidor exatos da public.9 montada localmente concluíram uma raid offline e gravaram uma bolsa; as demais validações da public.8 abaixo são históricas.
 
 ## Estado da validação
 
@@ -49,16 +51,17 @@ em `modrinth.index.json`.
 | Inicial e treinador | O cliente public.8 importado no Prism conectou a servidor dedicado offline e venceu uma treinadora com Pokémon de teste no nível 100. A escolha de inicial foi verificada no cliente public.7 importado. |
 | Mega Evolução | Um GameTest de cliente com os JARs instalados da public.8 selecionou Mega na interface e verificou turno, vitória e reversão. |
 | Raid | Cliente e servidor offline separados, usando os JARs exatos da public.8 montada localmente, derrotaram Zubat e obtiveram uma bolsa de raid com auxílio de teste no cliente. |
-| Pendente | Testar pressão física da tecla, captura como recompensa, multiplayer autenticado e raid com dois jogadores. |
+| Raid public.9 | O cliente e servidor exatos da public.9 montada localmente derrotaram Zubat e gravaram uma bolsa, com um auxiliar de teste opcional. |
+| Pendente | Importação no aplicativo CurseForge, pressão física da tecla, captura como recompensa, multiplayer autenticado e raid com dois jogadores. |
 
 O [histórico de validação](docs/validation-history.pt-BR.md) preserva os resultados anteriores e seus limites. O [índice dos ports](https://github.com/hugolsramos01-bit/cobblemon-26.3-ecosystem) reúne as licenças, créditos e links dos projetos.
 
-## Roteiro curto de teste da public.8
+## Roteiro curto de teste da public.9
 
 Use uma instância separada e crie um mundo de teste com comandos habilitados.
 Anote o resultado de cada etapa e guarde `logs/latest.log` se houver erro.
 
-1. **Instalação e inicial:** importe a public.8 no Prism, abra o jogo, crie o
+1. **Instalação e inicial:** importe a public.9 no Prism, abra o jogo, crie o
    mundo e escolha um Pokémon inicial. Confira se ele aparece na equipe e pode
    ser colocado para fora e recolhido.
 2. **Treinador:** encontre um treinador, comece uma batalha, use golpes até
@@ -83,13 +86,13 @@ abaixo. O Jade não faz parte deste pacote.
 
 Para gerar e verificar o pacote a partir deste repositório, instale Python 3 e
 execute `python verify_downloads.py` e `python build.py`. A verificação baixa os
-arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public8.mrpack`.
+arquivos e compara os hashes; a geração cria `dist/aventura-26.3-public9.mrpack`.
 
 ## Montagem local para CurseForge e servidor
 
 No Windows, baixe o [código deste repositório em ZIP](https://github.com/hugolsramos01-bit/aventura-modpack-26.3/archive/refs/heads/main.zip),
 extraia-o, instale Python 3 se necessário e abra `Montar-CurseForge-e-servidor.bat`.
-Quando terminar, importe o ZIP `aventura-public8-local-CurseForge.zip` pelo
+Quando terminar, importe o ZIP `aventura-public9-local-CurseForge.zip` pelo
 CurseForge em **Minecraft → Criar perfil personalizado → Importar**. Para o
 servidor, use o outro ZIP gerado. Os arquivos ficam em `dist/local-assembled`.
 

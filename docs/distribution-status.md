@@ -1,6 +1,6 @@
 # Distribution status and next steps
 
-Reviewed on 12 December 2026. This is a community experimental Fabric port,
+Public.9 pins the resource-fix Mega candidate. Its exact locally assembled client and server JARs completed an offline Zubat raid and saved a raid pouch. Earlier checks below refer to public.8 unless otherwise stated. This is a community experimental Fabric port,
 not an official Cobblemon release or an approved Modrinth/CurseForge listing.
 
 | Route | Today | Remaining work |
@@ -35,6 +35,6 @@ enough value to justify its maintenance. Until then, advertise the GitHub
 prerelease and the existing `.mrpack` as experimental, with backups and explicit
 version pins.
 
-The [artifact source inventory](artifact-provenance.md) lists the host and
+The [public.9 artifact source inventory](artifact-provenance-public9.md) lists the host and
 declared Fabric license metadata for each of the 19 pinned JARs. It highlights
 where individual project and asset terms still need review before redistribution.
