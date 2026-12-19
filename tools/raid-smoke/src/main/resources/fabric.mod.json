@@ -1,1 +1,18 @@
-{"schemaVersion":1,"id":"aventura_public7_test_host","version":"1.0.0","environment":"client","entrypoints":{"client":["test.public7.ExternalRaidProbe"]},"depends":{"fabricloader":">=0.19.5","fabric-api":"*","cobblemonraiddens":"*"}}
+{
+  "schemaVersion": 1,
+  "id": "aventura_public7_test_host",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "test.public7.ExternalRaidProbe",
+      "test.probe.ModelProbe",
+      "test.probe.SoundProbe"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "cobblemonraiddens": "*"
+  }
+}

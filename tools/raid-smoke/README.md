@@ -30,4 +30,24 @@ On other platforms use `./gradlew`. Put the resulting `build/libs/aventura-raid-
 
 This probes a single automated route; it does not prove capture rewards, physical key input, authenticated networking, or two-player raids. The helper uses implementation-specific APIs and coordinates and must be revalidated if mod versions change.
 
+## Check Mew and Mewtwo resources
+
+The same test-only JAR offers a separate opt-in check with
+`-Daventura.model.probe=true`. Once a player enters a world it checks that Mew
+and Mewtwo resolve Pokémon posers and textures, and their `_fetus` resources
+resolve fossil posers and textures. Look for both `[MODEL PROBE] PASS` lines or
+an `[MODEL PROBE] ERROR` in the client log. The check only reads loaded model
+state; it does not create a Pokémon or establish visual correctness. It is
+disabled when the flag is absent. The private r32 pack passed this check in an
+isolated local client and server.
+
+## Inspect loaded sound-event weights
+
+Use `-Daventura.sound.probe=true` in a disposable client to log the registered
+weights for a Cobblemon bottle-break event, a Mega cry and, if installed, a
+Bulbasaur ambient event. `[SOUND PROBE]` is a read-only diagnostic; `ambient=-1`
+means that optional event is absent. Weight is not a volume measurement and
+does not by itself establish that a sound is audible. The probe is disabled by
+default.
+
 The helper build was exercised against a separate client and fresh dedicated server with the private r30 integration (Raid Dens dev.5 and Asymmetric Battles dev.2): it defeated Zubat and the disposable player save contained a raid pouch. A separate run using the exact JARs from the locally assembled public.8 client and server ZIPs also defeated Zubat and saved a raid pouch.
